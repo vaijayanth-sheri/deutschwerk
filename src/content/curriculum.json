@@ -1,0 +1,172 @@
+{
+  "version": 1,
+  "courseTitle": "DeutschWerk",
+  "description": "A speaking-first German practice course from A2 to B1.",
+  "chapters": [
+    {
+      "id": "chapter-01",
+      "slug": "satzbau",
+      "title": "Satzbau",
+      "subtitle": "German sentence structure",
+      "level": "A2-B1",
+      "track": "grammar",
+      "durationMinutes": 40,
+      "published": true,
+      "contentFile": "chapter-01-satzbau.json"
+    },
+    {
+      "id": "chapter-02",
+      "slug": "akkusativ-dativ",
+      "title": "Akkusativ & Dativ",
+      "subtitle": "Cases in everyday communication",
+      "level": "A2",
+      "track": "grammar",
+      "durationMinutes": 40,
+      "published": false,
+      "contentFile": "chapter-02-akkusativ-dativ.json"
+    },
+    {
+      "id": "chapter-03",
+      "slug": "wechselpraepositionen",
+      "title": "Wechselpräpositionen",
+      "subtitle": "Location and direction",
+      "level": "A2-B1",
+      "track": "grammar",
+      "durationMinutes": 40,
+      "published": false,
+      "contentFile": "chapter-03-wechselpraepositionen.json"
+    },
+    {
+      "id": "chapter-04",
+      "slug": "perfekt",
+      "title": "Perfekt",
+      "subtitle": "Talking about past events",
+      "level": "A2",
+      "track": "grammar",
+      "durationMinutes": 40,
+      "published": false,
+      "contentFile": "chapter-04-perfekt.json"
+    },
+    {
+      "id": "chapter-05",
+      "slug": "praeteritum",
+      "title": "Präteritum",
+      "subtitle": "Common past-tense forms",
+      "level": "A2-B1",
+      "track": "grammar",
+      "durationMinutes": 40,
+      "published": false,
+      "contentFile": "chapter-05-praeteritum.json"
+    },
+    {
+      "id": "chapter-06",
+      "slug": "modalverben",
+      "title": "Modalverben",
+      "subtitle": "Ability, obligation, permission and intention",
+      "level": "A2-B1",
+      "track": "grammar",
+      "durationMinutes": 40,
+      "published": false,
+      "contentFile": "chapter-06-modalverben.json"
+    },
+    {
+      "id": "chapter-07",
+      "slug": "nebensaetze",
+      "title": "Nebensätze",
+      "subtitle": "Reasons, conditions and reported thoughts",
+      "level": "B1",
+      "track": "grammar",
+      "durationMinutes": 40,
+      "published": false,
+      "contentFile": "chapter-07-nebensaetze.json"
+    },
+    {
+      "id": "chapter-08",
+      "slug": "konnektoren",
+      "title": "Konnektoren",
+      "subtitle": "Connecting ideas naturally",
+      "level": "B1",
+      "track": "speaking",
+      "durationMinutes": 40,
+      "published": false,
+      "contentFile": "chapter-08-konnektoren.json"
+    },
+    {
+      "id": "chapter-09",
+      "slug": "reflexive-verben",
+      "title": "Reflexive Verben",
+      "subtitle": "Routines and everyday actions",
+      "level": "A2-B1",
+      "track": "vocabulary",
+      "durationMinutes": 40,
+      "published": false,
+      "contentFile": "chapter-09-reflexive-verben.json"
+    },
+    {
+      "id": "chapter-10",
+      "slug": "adjektivdeklination",
+      "title": "Adjektivdeklination",
+      "subtitle": "Describing people and things",
+      "level": "B1",
+      "track": "grammar",
+      "durationMinutes": 40,
+      "published": false,
+      "contentFile": "chapter-10-adjektivdeklination.json"
+    },
+    {
+      "id": "chapter-11",
+      "slug": "fragen-antworten",
+      "title": "Fragen & Antworten",
+      "subtitle": "Sustaining natural conversations",
+      "level": "A2-B1",
+      "track": "speaking",
+      "durationMinutes": 40,
+      "published": false,
+      "contentFile": "chapter-11-fragen-antworten.json"
+    },
+    {
+      "id": "chapter-12",
+      "slug": "meinungen-aeussern",
+      "title": "Meinungen ausdrücken",
+      "subtitle": "Expressing and supporting opinions",
+      "level": "B1",
+      "track": "speaking",
+      "durationMinutes": 40,
+      "published": false,
+      "contentFile": "chapter-12-meinungen-aeussern.json"
+    },
+    {
+      "id": "chapter-13",
+      "slug": "alltagssituationen",
+      "title": "Alltagssituationen",
+      "subtitle": "Practical everyday interactions",
+      "level": "B1",
+      "track": "speaking",
+      "durationMinutes": 40,
+      "published": false,
+      "contentFile": "chapter-13-alltagssituationen.json"
+    },
+    {
+      "id": "chapter-14",
+      "slug": "berufsdeutsch",
+      "title": "Berufsdeutsch",
+      "subtitle": "Communication at work",
+      "level": "B1",
+      "track": "professional",
+      "durationMinutes": 40,
+      "published": false,
+      "contentFile": "chapter-14-berufsdeutsch.json"
+    },
+    {
+      "id": "chapter-15",
+      "slug": "integration-challenge",
+      "title": "Integration Challenge",
+      "subtitle": "Combining skills in realistic conversations",
+      "level": "B1",
+      "track": "speaking",
+      "durationMinutes": 40,
+      "published": false,
+      "contentFile": "chapter-15-integration-challenge.json"
+    }
+  ]
+}

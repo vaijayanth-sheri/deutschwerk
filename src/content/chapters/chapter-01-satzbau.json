@@ -1,0 +1,507 @@
+{
+  "schemaVersion": 1,
+  "id": "chapter-01",
+  "title": "Satzbau",
+  "subtitle": "Build clear German sentences without translating word by word",
+  "level": "A2-B1",
+  "track": "grammar",
+  "durationMinutes": 40,
+  "learningObjectives": [
+    "Use the verb-second rule in German main clauses.",
+    "Start a main clause with time or place information and maintain correct word order.",
+    "Form W-questions and yes/no questions.",
+    "Build sentences with modal verbs and infinitives.",
+    "Produce a short spoken description using varied sentence openings."
+  ],
+  "sections": [
+    {
+      "id": "concept-v2",
+      "type": "concept",
+      "title": "1. The verb-second rule",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In a normal German main clause, the conjugated (finite) verb occupies the second constituent position. The first position can contain the subject, a time phrase, a place phrase, or another element. The verb remains in position two."
+        },
+        {
+          "type": "sentence",
+          "german": "Ich lerne heute Deutsch.",
+          "translation": "I am learning German today.",
+          "note": "Subject first; the conjugated verb is second."
+        },
+        {
+          "type": "sentence",
+          "german": "Heute lerne ich Deutsch.",
+          "translation": "Today I am learning German.",
+          "note": "The time expression takes the first position, so the subject follows the verb."
+        },
+        {
+          "type": "sentence",
+          "german": "In München arbeite ich bei einem Energieversorger.",
+          "translation": "In Munich, I work for an energy provider.",
+          "note": "The place phrase is one constituent; the finite verb is still second."
+        },
+        {
+          "type": "sentence",
+          "german": "Am frühen Morgen trinke ich zuerst einen Kaffee.",
+          "translation": "Early in the morning, I first drink a coffee.",
+          "note": "'Am frühen Morgen' is three words, but only one constituent in position one."
+        },
+        {
+          "type": "sentence",
+          "german": "Nach der Besprechung schreibe ich eine kurze E-Mail.",
+          "translation": "After the meeting, I write a short email.",
+          "note": "Fronted prepositional time phrase followed immediately by the finite verb 'schreibe'."
+        },
+        {
+          "type": "sentence",
+          "german": "Leider habe ich heute keine Zeit.",
+          "translation": "Unfortunately, I have no time today.",
+          "note": "A sentence adverb like 'Leider' can occupy position one, pushing 'ich' after 'habe'."
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "title": "Common mistake",
+          "text": "Incorrect: Heute ich lerne Deutsch. Correct: Heute lerne ich Deutsch. Do not put the subject between the fronted time expression and the finite verb."
+        },
+        {
+          "type": "paragraph",
+          "text": "Position two means the second constituent, not necessarily the second written word. For example, 'Am frühen Morgen' is one constituent even though it contains three words."
+        }
+      ]
+    },
+    {
+      "id": "examples-openings",
+      "type": "examples",
+      "title": "2. Change the opening, keep the verb in position two",
+      "examples": [
+        {
+          "german": "Ich fahre morgen nach München.",
+          "translation": "I am travelling to Munich tomorrow.",
+          "note": "Subject first."
+        },
+        {
+          "german": "Morgen fahre ich nach München.",
+          "translation": "Tomorrow I am travelling to Munich.",
+          "note": "Time phrase first."
+        },
+        {
+          "german": "Mit dem Zug fahre ich nach München.",
+          "translation": "I am travelling to Munich by train.",
+          "note": "Manner phrase first; emphasis changes slightly."
+        },
+        {
+          "german": "Nach der Arbeit treffe ich meine Freunde.",
+          "translation": "After work, I meet my friends.",
+          "note": "Time phrase first."
+        },
+        {
+          "german": "Im Büro spreche ich meistens Deutsch.",
+          "translation": "In the office, I mostly speak German.",
+          "note": "Place phrase first; finite verb 'spreche' stays in position two."
+        },
+        {
+          "german": "Jeden Dienstag gehe ich nach der Arbeit zum Sport.",
+          "translation": "Every Tuesday, I go to exercise after work.",
+          "note": "Two-word time phrase in position one; subject 'ich' follows the verb."
+        }
+      ]
+    },
+    {
+      "id": "concept-questions",
+      "type": "concept",
+      "title": "3. Questions",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "W-questions normally begin with a question word, followed by the finite verb and then the subject."
+        },
+        {
+          "type": "sentence",
+          "german": "Warum lernst du Deutsch?",
+          "translation": "Why are you learning German?"
+        },
+        {
+          "type": "sentence",
+          "german": "Wann beginnt die Besprechung?",
+          "translation": "When does the meeting start?"
+        },
+        {
+          "type": "sentence",
+          "german": "Wo wohnst du in München?",
+          "translation": "Where do you live in Munich?",
+          "note": "Question word 'Wo' + finite verb 'wohnst' + subject 'du'."
+        },
+        {
+          "type": "paragraph",
+          "text": "Yes/no questions normally begin with the finite verb, followed by the subject."
+        },
+        {
+          "type": "sentence",
+          "german": "Arbeitest du heute?",
+          "translation": "Are you working today?"
+        },
+        {
+          "type": "sentence",
+          "german": "Kannst du mir helfen?",
+          "translation": "Can you help me?"
+        },
+        {
+          "type": "sentence",
+          "german": "Hast du morgen Nachmittag kurz Zeit?",
+          "translation": "Do you have a moment tomorrow afternoon?",
+          "note": "Polite, natural workplace question starting directly with the finite verb 'Hast'."
+        }
+      ]
+    },
+    {
+      "id": "concept-modal",
+      "type": "concept",
+      "title": "4. Modal verbs and the infinitive",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In a main clause with a modal verb, the conjugated modal verb occupies position two. The infinitive usually goes to the end of the clause."
+        },
+        {
+          "type": "sentence",
+          "german": "Ich muss heute länger arbeiten.",
+          "translation": "I have to work longer today.",
+          "note": "'muss' is finite and in position two; 'arbeiten' is at the end."
+        },
+        {
+          "type": "sentence",
+          "german": "Am Wochenende möchte ich meine Freunde besuchen.",
+          "translation": "At the weekend, I would like to visit my friends."
+        },
+        {
+          "type": "sentence",
+          "german": "Nach dem Kurs kann ich besser frei sprechen.",
+          "translation": "After the course, I can speak more freely.",
+          "note": "Time phrase first, modal verb 'kann' second, infinitive 'sprechen' at the end."
+        },
+        {
+          "type": "sentence",
+          "german": "Wir wollen das Projekt bis Freitag abschließen.",
+          "translation": "We want to finish the project by Friday.",
+          "note": "'wollen' in position two; 'abschließen' stays at the end as an infinitive."
+        },
+        {
+          "type": "sentence",
+          "german": "Hier darf man nicht parken.",
+          "translation": "You are not allowed to park here.",
+          "note": "Place adverb 'Hier' first, modal verb 'darf' second, infinitive 'parken' last."
+        },
+        {
+          "type": "sentence",
+          "german": "Morgen soll ich den neuen Kollegen einarbeiten.",
+          "translation": "Tomorrow I am supposed to onboard the new colleague.",
+          "note": "Time phrase first, modal verb 'soll' second, infinitive 'einarbeiten' at the end."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "title": "Remember",
+          "text": "When a time phrase starts the sentence, the finite modal verb still comes second: Morgen muss ich früh aufstehen."
+        }
+      ]
+    },
+    {
+      "id": "examples-real-life",
+      "type": "examples",
+      "title": "5. Useful everyday and work examples",
+      "examples": [
+        {
+          "german": "Heute arbeite ich von zu Hause.",
+          "translation": "Today I am working from home."
+        },
+        {
+          "german": "Nach der Arbeit gehe ich einkaufen.",
+          "translation": "After work, I go shopping."
+        },
+        {
+          "german": "Am Wochenende treffe ich Freunde.",
+          "translation": "At the weekend, I meet friends."
+        },
+        {
+          "german": "Morgen muss ich an einer Besprechung teilnehmen.",
+          "translation": "Tomorrow I have to attend a meeting."
+        },
+        {
+          "german": "Warum möchtest du in Deutschland arbeiten?",
+          "translation": "Why would you like to work in Germany?"
+        },
+        {
+          "german": "Am Dienstagabend gehe ich oft mit Kollegen essen.",
+          "translation": "On Tuesday evening, I often go out to eat with colleagues.",
+          "note": "Natural spoken sentence combining a fronted time phrase and verb-second order."
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "type": "practice",
+      "title": "6. Guided practice",
+      "exerciseIds": [
+        "ex-v2-01",
+        "ex-v2-02",
+        "ex-v2-03",
+        "ex-fill-01",
+        "ex-order-01",
+        "ex-order-02",
+        "ex-correct-01",
+        "ex-translate-01",
+        "ex-translate-02"
+      ]
+    },
+    {
+      "id": "application",
+      "type": "application",
+      "title": "7. Apply it in conversation",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Imagine that a colleague asks what your day looks like. Answer using at least three different sentence openings. Include one time phrase, one place phrase, and one modal verb."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Heute ...",
+            "Nach der Arbeit ...",
+            "Am Abend ...",
+            "Morgen muss ich ..."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "type": "speaking",
+      "title": "8. Speaking challenge",
+      "prompt": {
+        "title": "Mein Alltag in München",
+        "scenario": "You are describing a normal weekday to a colleague you have recently met.",
+        "preparationSeconds": 60,
+        "speakingSeconds": 90,
+        "instructions": [
+          "Say where you live and what you do during the week.",
+          "Describe what you usually do after work.",
+          "Explain one thing you need to do tomorrow.",
+          "Use at least three different sentence openings.",
+          "Speak naturally; do not read a prepared paragraph."
+        ],
+        "selfAssessment": [
+          "I used complete sentences.",
+          "I kept the finite verb in the correct position in main clauses.",
+          "I used more than one sentence opening.",
+          "I used a modal verb with an infinitive.",
+          "I communicated my ideas without reading a model paragraph."
+        ],
+        "chatGPTPrompt": "Act as my A2-B1 German conversation partner. Talk with me about everyday life in Munich. Ask one question at a time and let me finish. Focus on main-clause word order, verb-second position, questions and modal verbs. Speak German by default. After each answer, briefly correct important errors and give a natural alternative. Do not turn the conversation into a grammar lecture. At the end, identify my three most important improvement areas."
+      }
+    },
+    {
+      "id": "review",
+      "type": "review",
+      "title": "9. Review and completion",
+      "checklist": [
+        "I can explain the verb-second rule in a German main clause.",
+        "I can start a sentence with a time or place phrase and maintain V2 word order.",
+        "I can form W-questions and yes/no questions.",
+        "I can use a modal verb with an infinitive at the end of the clause.",
+        "I completed the speaking challenge aloud."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-v2-01",
+      "type": "multiple_choice",
+      "prompt": "Choose the grammatically correct sentence.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Heute ich gehe zur Arbeit."
+        },
+        {
+          "id": "b",
+          "text": "Heute gehe ich zur Arbeit."
+        },
+        {
+          "id": "c",
+          "text": "Heute gehe zur Arbeit ich."
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "The time phrase 'Heute' occupies the first constituent position. The finite verb 'gehe' must be second, followed by the subject 'ich'."
+    },
+    {
+      "id": "ex-v2-02",
+      "type": "multiple_choice",
+      "prompt": "Choose the correct W-question.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Warum du lernst Deutsch?"
+        },
+        {
+          "id": "b",
+          "text": "Warum lernst du Deutsch?"
+        },
+        {
+          "id": "c",
+          "text": "Warum Deutsch du lernst?"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "A W-question normally follows question word + finite verb + subject."
+    },
+    {
+      "id": "ex-v2-03",
+      "type": "multiple_choice",
+      "prompt": "Choose the correct modal-verb sentence.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ich muss heute arbeiten."
+        },
+        {
+          "id": "b",
+          "text": "Ich heute muss arbeiten."
+        },
+        {
+          "id": "c",
+          "text": "Ich muss arbeiten heute."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "The finite modal verb 'muss' is in position two. The infinitive 'arbeiten' goes to the end. Option c can occur with special emphasis in some contexts, but it is not the neutral target pattern for this exercise."
+    },
+    {
+      "id": "ex-fill-01",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: Morgen ___ ich von zu Hause.",
+      "acceptedAnswers": [
+        "arbeite"
+      ],
+      "caseSensitive": false,
+      "explanation": "The subject is 'ich', so the verb 'arbeiten' is conjugated as 'arbeite'. The finite verb follows the initial time phrase."
+    },
+    {
+      "id": "ex-order-01",
+      "type": "sentence_order",
+      "prompt": "Arrange the sentence elements into a natural main clause.",
+      "tokens": [
+        {
+          "id": "t1",
+          "text": "Morgen"
+        },
+        {
+          "id": "t2",
+          "text": "fahre"
+        },
+        {
+          "id": "t3",
+          "text": "ich"
+        },
+        {
+          "id": "t4",
+          "text": "nach München."
+        }
+      ],
+      "acceptedOrders": [
+        [
+          "t1",
+          "t2",
+          "t3",
+          "t4"
+        ]
+      ],
+      "explanation": "The initial time phrase is followed by the finite verb, then the subject and remaining information."
+    },
+    {
+      "id": "ex-order-02",
+      "type": "sentence_order",
+      "prompt": "Arrange the sentence elements into a correct modal-verb sentence.",
+      "tokens": [
+        {
+          "id": "t1",
+          "text": "Am Wochenende"
+        },
+        {
+          "id": "t2",
+          "text": "möchte"
+        },
+        {
+          "id": "t3",
+          "text": "ich"
+        },
+        {
+          "id": "t4",
+          "text": "meine Freunde"
+        },
+        {
+          "id": "t5",
+          "text": "besuchen."
+        }
+      ],
+      "acceptedOrders": [
+        [
+          "t1",
+          "t2",
+          "t3",
+          "t4",
+          "t5"
+        ]
+      ],
+      "explanation": "The time phrase is first, the finite modal verb is second, and the infinitive 'besuchen' is at the end."
+    },
+    {
+      "id": "ex-correct-01",
+      "type": "error_correction",
+      "prompt": "Correct the word order: 'Heute ich gehe einkaufen.'",
+      "sourceSentence": "Heute ich gehe einkaufen.",
+      "acceptedCorrections": [
+        "Heute gehe ich einkaufen."
+      ],
+      "modelCorrection": "Heute gehe ich einkaufen.",
+      "explanation": "The finite verb 'gehe' must be in the second constituent position, before the subject 'ich'."
+    },
+    {
+      "id": "ex-translate-01",
+      "type": "translation",
+      "prompt": "Translate into German: Tomorrow I am working from home.",
+      "acceptedAnswers": [
+        "Morgen arbeite ich von zu Hause.",
+        "Morgen arbeite ich zuhause."
+      ],
+      "modelAnswer": "Morgen arbeite ich von zu Hause.",
+      "explanation": "Starting with 'Morgen' means the finite verb 'arbeite' comes next. 'Von zu Hause' and 'zuhause' can both be used in this context."
+    },
+    {
+      "id": "ex-translate-02",
+      "type": "translation",
+      "prompt": "Translate into German: I want to speak German more confidently.",
+      "acceptedAnswers": [
+        "Ich möchte selbstbewusster Deutsch sprechen.",
+        "Ich will selbstbewusster Deutsch sprechen."
+      ],
+      "modelAnswer": "Ich möchte selbstbewusster Deutsch sprechen.",
+      "explanation": "'Möchte' or 'will' is the finite modal-like verb in position two; 'sprechen' is the infinitive at the end. The two versions differ slightly in tone."
+    }
+  ],
+  "completionChecklist": [
+    "I can explain the verb-second rule in a German main clause.",
+    "I can start a sentence with a time or place phrase and maintain V2 word order.",
+    "I can form W-questions and yes/no questions.",
+    "I can use a modal verb with an infinitive at the end of the clause.",
+    "I completed the speaking challenge aloud."
+  ]
+}
