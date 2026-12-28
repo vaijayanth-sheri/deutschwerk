@@ -22,7 +22,7 @@
       "level": "A2",
       "track": "grammar",
       "durationMinutes": 40,
-      "published": false,
+      "published": true,
       "contentFile": "chapter-02-akkusativ-dativ.json"
     },
     {
@@ -33,7 +33,7 @@
       "level": "A2-B1",
       "track": "grammar",
       "durationMinutes": 40,
-      "published": false,
+      "published": true,
       "contentFile": "chapter-03-wechselpraepositionen.json"
     },
     {

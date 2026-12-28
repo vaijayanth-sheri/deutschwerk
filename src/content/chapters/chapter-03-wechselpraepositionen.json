@@ -1,0 +1,438 @@
+{
+  "schemaVersion": 1,
+  "id": "chapter-03",
+  "title": "Wechselpräpositionen",
+  "subtitle": "Location and direction",
+  "level": "A2-B1",
+  "track": "grammar",
+  "durationMinutes": 40,
+  "learningObjectives": [
+    "Master the nine German two-way prepositions.",
+    "Decide accurately between Wo? (dative) and Wohin? (accusative).",
+    "Use dative for static locations and accusative for destinations.",
+    "Distinguish stehen/stellen, liegen/legen and sitzen/setzen in context.",
+    "Describe your apartment and explain your daily commute aloud."
+  ],
+  "sections": [
+    {
+      "id": "concept-nine-preps",
+      "type": "concept",
+      "title": "1. The nine two-way prepositions",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Nine German spatial prepositions can take either the dative or the accusative depending on meaning. Building directly on Chapter 02, you already know the articles—now you choose the case based on whether you are describing a location or a destination."
+        },
+        {
+          "type": "table",
+          "headers": ["Preposition", "Core meaning", "Short example"],
+          "rows": [
+            ["an", "at / on (vertical surface, edge)", "am Fenster / an die Wand"],
+            ["auf", "on (horizontal surface)", "auf dem Tisch / auf den Tisch"],
+            ["hinter", "behind", "hinter dem Haus / hinter das Haus"],
+            ["in", "in / into", "im Büro / ins Büro"],
+            ["neben", "next to", "neben dem Sofa / neben das Sofa"],
+            ["über", "above / over", "über dem Tisch / über die Straße"],
+            ["unter", "under / below", "unter dem Stuhl / unter den Stuhl"],
+            ["vor", "in front of", "vor dem Bahnhof / vor den Bahnhof"],
+            ["zwischen", "between", "zwischen den Häusern / zwischen die Stühle"]
+          ]
+        },
+        {
+          "type": "sentence",
+          "german": "Das Bild hängt an der Wand.",
+          "translation": "The picture is hanging on the wall.",
+          "note": "'an' is used for vertical surfaces and edges."
+        },
+        {
+          "type": "sentence",
+          "german": "Mein Laptop liegt auf dem Schreibtisch.",
+          "translation": "My laptop is lying on the desk.",
+          "note": "'auf' is used for horizontal surfaces."
+        },
+        {
+          "type": "sentence",
+          "german": "Die Bushaltestelle ist direkt vor dem Gebäude.",
+          "translation": "The bus stop is directly in front of the building.",
+          "note": "Static location (Wo?) → dative 'dem Gebäude'."
+        },
+        {
+          "type": "sentence",
+          "german": "Hinter dem Haus gibt es einen kleinen Garten.",
+          "translation": "Behind the house there is a small garden.",
+          "note": "Static location (Wo?) → dative 'dem Haus'."
+        },
+        {
+          "type": "sentence",
+          "german": "Die Lampe hängt über dem Esstisch.",
+          "translation": "The lamp hangs above the dining table.",
+          "note": "Static position (Wo?) → dative 'dem Esstisch'."
+        },
+        {
+          "type": "sentence",
+          "german": "Der kleine Tisch steht zwischen dem Sofa und dem Fenster.",
+          "translation": "The small table stands between the sofa and the window.",
+          "note": "Both nouns after 'zwischen' take the dative here."
+        }
+      ]
+    },
+    {
+      "id": "concept-wo-wohin",
+      "type": "concept",
+      "title": "2. Wo? (Dative) versus Wohin? (Accusative)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ask yourself one question: Does the sentence describe where something already is (Wo?), or where something is moving to (Wohin?)? Wo? takes the dative; Wohin? takes the accusative."
+        },
+        {
+          "type": "table",
+          "headers": ["Question", "Case", "Common contractions", "Example"],
+          "rows": [
+            ["Wo? (Location)", "Dative", "im (in dem), am (an dem)", "Ich bin im Büro."],
+            ["Wohin? (Destination)", "Accusative", "ins (in das), ans (an das), aufs (auf das)", "Ich gehe ins Büro."]
+          ]
+        },
+        {
+          "type": "sentence",
+          "german": "Ich bin heute im Büro.",
+          "translation": "I am in the office today.",
+          "note": "Wo? → dative: in dem Büro = im Büro."
+        },
+        {
+          "type": "sentence",
+          "german": "Morgen früh fahre ich ins Büro.",
+          "translation": "Tomorrow morning I am commuting to the office.",
+          "note": "Wohin? → accusative: in das Büro = ins Büro."
+        },
+        {
+          "type": "sentence",
+          "german": "Wir warten vor dem Bahnhof.",
+          "translation": "We are waiting in front of the station.",
+          "note": "Wo? → static location, dative 'dem Bahnhof'."
+        },
+        {
+          "type": "sentence",
+          "german": "Der Bus fährt direkt vor den Bahnhof.",
+          "translation": "The bus drives right up in front of the station.",
+          "note": "Wohin? → movement to a destination, accusative 'den Bahnhof'."
+        },
+        {
+          "type": "sentence",
+          "german": "Ich sitze am Fenster.",
+          "translation": "I am sitting by the window.",
+          "note": "Wo? → dative: an dem Fenster = am Fenster."
+        },
+        {
+          "type": "sentence",
+          "german": "Ich gehe kurz ans Fenster.",
+          "translation": "I am walking over to the window for a moment.",
+          "note": "Wohin? → accusative: an das Fenster = ans Fenster."
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "title": "Common mistake: movement inside one place",
+          "text": "Movement alone does not automatically mean accusative. 'Ich jogge im Park' (dative) means you are jogging inside the park (Wo?). 'Ich jogge in den Park' (accusative) means you are jogging from outside into the park (Wohin?)."
+        }
+      ]
+    },
+    {
+      "id": "concept-verb-pairs",
+      "type": "concept",
+      "title": "3. stehen/stellen, liegen/legen and sitzen/setzen",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "German separates describing a position from placing something into a position. Position verbs answer Wo? and pair with the dative. Placement verbs take a direct object, answer Wohin?, and pair with the accusative."
+        },
+        {
+          "type": "table",
+          "headers": ["Position (Wo? → Dative)", "Placement / Action (Wohin? → Accusative)", "Meaning"],
+          "rows": [
+            ["stehen (to stand / be upright)", "stellen (to put upright)", "vertical / standing"],
+            ["liegen (to lie / be flat)", "legen (to lay / place flat)", "horizontal / flat"],
+            ["sitzen (to sit)", "setzen (to seat / sit down)", "seated position"]
+          ]
+        },
+        {
+          "type": "sentence",
+          "german": "Die Kaffeetasse steht auf dem Schreibtisch.",
+          "translation": "The coffee cup is standing on the desk.",
+          "note": "'stehen' = static position (Wo?) → dative 'dem Schreibtisch'."
+        },
+        {
+          "type": "sentence",
+          "german": "Ich stelle die Kaffeetasse auf den Schreibtisch.",
+          "translation": "I am putting the coffee cup onto the desk.",
+          "note": "'stellen' = placing upright (Wohin?) → accusative 'den Schreibtisch'."
+        },
+        {
+          "type": "sentence",
+          "german": "Mein Handy liegt neben dem Bett.",
+          "translation": "My mobile phone is lying next to the bed.",
+          "note": "'liegen' = static flat position (Wo?) → dative 'dem Bett'."
+        },
+        {
+          "type": "sentence",
+          "german": "Abends lege ich mein Handy neben das Bett.",
+          "translation": "In the evening I put my phone next to the bed.",
+          "note": "'legen' = placing flat (Wohin?) → accusative 'das Bett'."
+        },
+        {
+          "type": "sentence",
+          "german": "Ich sitze auf dem Stuhl am Fenster.",
+          "translation": "I am sitting on the chair by the window.",
+          "note": "'sitzen' = static position (Wo?) → dative 'dem Stuhl'."
+        },
+        {
+          "type": "sentence",
+          "german": "Ich setze mich auf den Stuhl am Fenster.",
+          "translation": "I sit down on the chair by the window.",
+          "note": "'sich setzen' = moving into a seated position (Wohin?) → accusative 'den Stuhl'."
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "title": "Common mistake",
+          "text": "Incorrect: Ich stelle die Flasche auf dem Tisch. Correct: Ich stelle die Flasche auf den Tisch. Whenever you use stellen, legen or setzen, the destination takes the accusative."
+        }
+      ]
+    },
+    {
+      "id": "examples-apartment-commute",
+      "type": "examples",
+      "title": "4. Apartment and commute examples",
+      "examples": [
+        {
+          "german": "In meinem Wohnzimmer steht ein Sofa direkt neben dem Fenster.",
+          "translation": "In my living room, a sofa stands right next to the window.",
+          "note": "Two static locations (Wo?): 'In meinem Wohnzimmer' and 'neben dem Fenster' (dative)."
+        },
+        {
+          "german": "Auf dem Schreibtisch liegen mein Laptop, ein Monitor und ein Notizbuch.",
+          "translation": "My laptop, a monitor and a notebook are lying on the desk.",
+          "note": "Static position with 'liegen' + dative 'auf dem Schreibtisch'."
+        },
+        {
+          "german": "Wenn ich nach Hause komme, lege ich meine Schlüssel sofort auf die Kommode.",
+          "translation": "When I come home, I immediately put my keys onto the chest of drawers.",
+          "note": "'legen' + destination (Wohin?) → accusative 'auf die Kommode'."
+        },
+        {
+          "german": "Morgens gehe ich um acht Uhr aus dem Haus und steige in die U-Bahn ein.",
+          "translation": "In the morning I leave the house at eight and get onto the underground.",
+          "note": "'einsteigen in' expresses direction into the train → accusative 'in die U-Bahn'."
+        },
+        {
+          "german": "In der U-Bahn sitze ich meistens am Fenster und höre einen Podcast.",
+          "translation": "On the underground I usually sit by the window and listen to a podcast.",
+          "note": "Static position while riding (Wo?) → dative 'In der U-Bahn' and 'am Fenster'."
+        },
+        {
+          "german": "Nach der Arbeit gehe ich oft noch in den Supermarkt neben meiner Wohnung.",
+          "translation": "After work I often stop by the supermarket next to my apartment.",
+          "note": "Combines Wohin? ('in den Supermarkt' = accusative) and Wo? ('neben meiner Wohnung' = dative) in one natural sentence."
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "type": "practice",
+      "title": "5. Guided practice",
+      "exerciseIds": [
+        "ex-c3-mc-01",
+        "ex-c3-mc-02",
+        "ex-c3-mc-03",
+        "ex-c3-fill-01",
+        "ex-c3-fill-02",
+        "ex-c3-order-01",
+        "ex-c3-order-02",
+        "ex-c3-correct-01",
+        "ex-c3-translate-01",
+        "ex-c3-translate-02"
+      ]
+    },
+    {
+      "id": "application",
+      "type": "application",
+      "title": "6. Apply it to your rooms and commute",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Look around the room you are in right now and think about your normal route to work or university. Say complete German sentences aloud using these starters—notice where you need Wo? (dative) and where you need Wohin? (accusative)."
+        },
+        {
+          "type": "list",
+          "items": [
+            "In meinem Zimmer steht ... neben dem / der ...",
+            "Auf meinem Schreibtisch liegt / liegen ...",
+            "Morgens lege / stelle ich ... auf den / die / das ...",
+            "Auf dem Weg zur Arbeit gehe / fahre ich in den / die / das ...",
+            "Im Zug / In der U-Bahn sitze ich meistens ..."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "type": "speaking",
+      "title": "7. Speaking challenge",
+      "prompt": {
+        "title": "Meine Wohnung und mein Weg zur Arbeit",
+        "scenario": "A new colleague asks what your apartment is like and how you usually commute to work.",
+        "preparationSeconds": 60,
+        "speakingSeconds": 100,
+        "instructions": [
+          "Describe one or two rooms in your apartment and say where key furniture or objects are (Wo? → dative).",
+          "Mention two actions you do when getting ready or arriving home using stellen, legen or setzen (Wohin? → accusative).",
+          "Explain your daily commute: which transport you get into, where you wait or sit, and where you go after work.",
+          "Use at least four different two-way prepositions (e.g., in, auf, an, neben, vor, unter, über).",
+          "Speak freely without reading a prepared paragraph."
+        ],
+        "selfAssessment": [
+          "I used dative accurately when describing static locations (Wo?).",
+          "I used accusative accurately when describing destinations or placement (Wohin?).",
+          "I used at least one pair from stehen/stellen, liegen/legen or sitzen/setzen correctly.",
+          "I used common contractions like im, ins or am naturally.",
+          "I spoke in complete sentences without reading a script."
+        ],
+        "chatGPTPrompt": "Act as my A2-B1 German conversation partner. Ask me about my apartment and my daily commute to work, one question at a time. Speak German by default and let me finish my answers. Pay special attention to Wechselpräpositionen (an, auf, hinter, in, neben, über, unter, vor, zwischen), Wo? (dative) vs. Wohin? (accusative), and the verb pairs stehen/stellen, liegen/legen, sitzen/setzen. After each reply, briefly correct any case or preposition errors and suggest one more natural phrasing. At the end, list my top three areas to practise."
+      }
+    },
+    {
+      "id": "review",
+      "type": "review",
+      "title": "8. Review and completion",
+      "checklist": [
+        "I can name and use the nine two-way prepositions.",
+        "I can decide between Wo? (dative) and Wohin? (accusative) in everyday sentences.",
+        "I can use contractions such as im, ins, am and ans naturally.",
+        "I can distinguish stehen/stellen, liegen/legen and sitzen/setzen.",
+        "I completed the apartment and commute speaking challenge aloud."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-c3-mc-01",
+      "type": "multiple_choice",
+      "prompt": "Choose the correct sentence describing a static location (Wo?).",
+      "options": [
+        { "id": "a", "text": "Das Sofa steht neben das Fenster." },
+        { "id": "b", "text": "Das Sofa steht neben dem Fenster." },
+        { "id": "c", "text": "Das Sofa steht neben den Fenster." }
+      ],
+      "correctOptionIds": ["b"],
+      "explanation": "'stehen' describes a static location (Wo?), so 'neben' takes the dative. 'das Fenster' (neuter) becomes 'dem Fenster'."
+    },
+    {
+      "id": "ex-c3-mc-02",
+      "type": "multiple_choice",
+      "prompt": "Choose the correct sentence describing placement (Wohin?).",
+      "options": [
+        { "id": "a", "text": "Ich stelle die Tasse auf dem Tisch." },
+        { "id": "b", "text": "Ich stelle die Tasse auf den Tisch." },
+        { "id": "c", "text": "Ich stehe die Tasse auf den Tisch." }
+      ],
+      "correctOptionIds": ["b"],
+      "explanation": "'stellen' describes placing something upright to a destination (Wohin?), so 'auf' takes the accusative: 'auf den Tisch'."
+    },
+    {
+      "id": "ex-c3-mc-03",
+      "type": "multiple_choice",
+      "prompt": "You are already inside the park and jogging there (no change of location). Choose the correct sentence.",
+      "options": [
+        { "id": "a", "text": "Ich jogge im Park." },
+        { "id": "b", "text": "Ich jogge in den Park." },
+        { "id": "c", "text": "Ich jogge ins Park." }
+      ],
+      "correctOptionIds": ["a"],
+      "explanation": "Activity taking place inside one area answers Wo? and uses the dative: 'in dem Park' = 'im Park'. 'in den Park' would mean jogging into the park from outside."
+    },
+    {
+      "id": "ex-c3-fill-01",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: Mein Laptop liegt auf ___ Schreibtisch.",
+      "acceptedAnswers": ["dem"],
+      "caseSensitive": false,
+      "explanation": "'liegen' describes a static location (Wo?), so 'auf' takes the dative. Masculine 'der Schreibtisch' becomes 'dem Schreibtisch'."
+    },
+    {
+      "id": "ex-c3-fill-02",
+      "type": "fill_blank",
+      "prompt": "Complete with ins or im: Morgens fahre ich um acht Uhr ___ Büro.",
+      "acceptedAnswers": ["ins", "in das"],
+      "caseSensitive": false,
+      "explanation": "'fahren' toward a destination answers Wohin? and takes the accusative: 'in das Büro' = 'ins Büro'."
+    },
+    {
+      "id": "ex-c3-order-01",
+      "type": "sentence_order",
+      "prompt": "Arrange the sentence elements into a natural main clause.",
+      "tokens": [
+        { "id": "t1", "text": "Ich" },
+        { "id": "t2", "text": "stelle" },
+        { "id": "t3", "text": "die Tasse" },
+        { "id": "t4", "text": "auf den Tisch." }
+      ],
+      "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+      "explanation": "Subject 'Ich' + finite verb 'stelle' (position two) + direct object 'die Tasse' + accusative destination 'auf den Tisch'."
+    },
+    {
+      "id": "ex-c3-order-02",
+      "type": "sentence_order",
+      "prompt": "Arrange the sentence elements to describe a room.",
+      "tokens": [
+        { "id": "t1", "text": "Im Wohnzimmer" },
+        { "id": "t2", "text": "steht" },
+        { "id": "t3", "text": "ein Sofa" },
+        { "id": "t4", "text": "neben dem Fenster." }
+      ],
+      "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+      "explanation": "Fronted location phrase 'Im Wohnzimmer' takes position one, followed by the finite verb 'steht', subject 'ein Sofa', and static location 'neben dem Fenster'."
+    },
+    {
+      "id": "ex-c3-correct-01",
+      "type": "error_correction",
+      "prompt": "Correct the case error in this sentence.",
+      "sourceSentence": "Ich lege das Buch auf dem Tisch.",
+      "acceptedCorrections": [
+        "Ich lege das Buch auf den Tisch."
+      ],
+      "modelCorrection": "Ich lege das Buch auf den Tisch.",
+      "explanation": "'legen' expresses movement/placement onto a surface (Wohin?), so masculine 'der Tisch' must take the accusative 'den Tisch'."
+    },
+    {
+      "id": "ex-c3-translate-01",
+      "type": "translation",
+      "prompt": "Translate into German: The keys are lying on the table.",
+      "acceptedAnswers": [
+        "Die Schlüssel liegen auf dem Tisch.",
+        "Der Schlüssel liegt auf dem Tisch."
+      ],
+      "modelAnswer": "Die Schlüssel liegen auf dem Tisch.",
+      "explanation": "'liegen' describes a static position (Wo?), so 'auf' takes the dative: 'auf dem Tisch'."
+    },
+    {
+      "id": "ex-c3-translate-02",
+      "type": "translation",
+      "prompt": "Translate into German: Tomorrow I am going into the office.",
+      "acceptedAnswers": [
+        "Morgen gehe ich ins Büro.",
+        "Morgen gehe ich in das Büro.",
+        "Ich gehe morgen ins Büro.",
+        "Ich gehe morgen in das Büro."
+      ],
+      "modelAnswer": "Morgen gehe ich ins Büro.",
+      "explanation": "Movement to a destination (Wohin?) takes the accusative: 'in das Büro' = 'ins Büro'. Remember V2 word order when starting with 'Morgen'."
+    }
+  ],
+  "completionChecklist": [
+    "I can name and use the nine two-way prepositions.",
+    "I can decide between Wo? (dative) and Wohin? (accusative) in everyday sentences.",
+    "I can use contractions such as im, ins, am and ans naturally.",
+    "I can distinguish stehen/stellen, liegen/legen and sitzen/setzen.",
+    "I completed the apartment and commute speaking challenge aloud."
+  ]
+}
