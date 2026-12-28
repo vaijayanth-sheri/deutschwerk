@@ -1,0 +1,483 @@
+{
+  "schemaVersion": 1,
+  "id": "chapter-02",
+  "title": "Akkusativ & Dativ",
+  "subtitle": "Choose the right case when talking about people, objects and everyday actions",
+  "level": "A2",
+  "track": "grammar",
+  "durationMinutes": 40,
+  "learningObjectives": [
+    "Identify the subject, accusative object and dative object in simple sentences.",
+    "Use common accusative and dative verbs in everyday situations.",
+    "Choose the correct case after common accusative and dative prepositions.",
+    "Use personal pronouns such as mich, mir, dich and dir correctly.",
+    "Ask for, give and explain things using natural German sentences."
+  ],
+  "sections": [
+    {
+      "id": "concept-cases",
+      "type": "concept",
+      "title": "1. What do the cases do?",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Cases show the grammatical role of a noun or pronoun. In this chapter, focus on two questions: Wen oder was? (accusative: whom or what?) and Wem? (dative: to whom or for whom?). The subject normally stays in the nominative."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Role",
+            "Question",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Subject (Nominativ)",
+              "Wer? / Was?",
+              "Der Kollege arbeitet."
+            ],
+            [
+              "Direct object (Akkusativ)",
+              "Wen? / Was?",
+              "Ich sehe den Kollegen."
+            ],
+            [
+              "Indirect object (Dativ)",
+              "Wem?",
+              "Ich helfe dem Kollegen."
+            ]
+          ]
+        },
+        {
+          "type": "sentence",
+          "german": "Der Kollege gibt der Kundin den Schlüssel.",
+          "translation": "The colleague gives the customer the key.",
+          "note": "Der Kollege = subject; der Kundin = recipient (dative); den Schlüssel = thing given (accusative)."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "title": "A useful way to think",
+          "text": "The accusative often marks the person or thing directly affected. The dative often marks the recipient or the person something is done for. This is a useful starting point, not a universal meaning rule."
+        }
+      ]
+    },
+    {
+      "id": "concept-articles",
+      "type": "concept",
+      "title": "2. Article changes: learn the patterns",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The most visible change is masculine singular: der becomes den in the accusative and dem in the dative. Feminine and neuter forms also change in the dative."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Nominativ",
+            "Akkusativ",
+            "Dativ"
+          ],
+          "rows": [
+            [
+              "der Mann",
+              "den Mann",
+              "dem Mann"
+            ],
+            [
+              "die Frau",
+              "die Frau",
+              "der Frau"
+            ],
+            [
+              "das Kind",
+              "das Kind",
+              "dem Kind"
+            ],
+            [
+              "die Freunde",
+              "die Freunde",
+              "den Freunden"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "In the dative plural, the noun often adds -n if it does not already end in -n or -s: mit den Freunden, bei den Kindern. Learn the noun and article together."
+        },
+        {
+          "type": "sentence",
+          "german": "Ich sehe den neuen Kollegen.",
+          "translation": "I see the new colleague.",
+          "note": "sehen takes an accusative object; masculine 'der Kollege' becomes 'den Kollegen'."
+        },
+        {
+          "type": "sentence",
+          "german": "Ich spreche mit der neuen Kollegin.",
+          "translation": "I am speaking with the new colleague.",
+          "note": "mit always takes the dative."
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "title": "Common trap",
+          "text": "Do not choose the case based only on English 'to' or 'for'. Learn the German verb or preposition with its required case."
+        }
+      ]
+    },
+    {
+      "id": "concept-verbs",
+      "type": "concept",
+      "title": "3. Verbs that require a case",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Some common verbs take an accusative object: sehen, haben, brauchen, kaufen, suchen, finden, fragen and besuchen. Some common verbs take a dative object: helfen, danken, gefallen, gehören, antworten and fehlen."
+        },
+        {
+          "type": "sentence",
+          "german": "Ich suche meinen Schlüssel.",
+          "translation": "I am looking for my key.",
+          "note": "suchen + accusative."
+        },
+        {
+          "type": "sentence",
+          "german": "Kannst du mir bitte helfen?",
+          "translation": "Can you please help me?",
+          "note": "helfen + dative: mir, not mich."
+        },
+        {
+          "type": "sentence",
+          "german": "Das neue Café gefällt meiner Freundin.",
+          "translation": "My friend likes the new café.",
+          "note": "The thing that is pleasing is the subject; the person experiencing it is dative."
+        },
+        {
+          "type": "sentence",
+          "german": "Ich danke Ihnen für Ihre Hilfe.",
+          "translation": "I thank you for your help.",
+          "note": "danken + dative. 'Ihnen' is the formal dative pronoun."
+        }
+      ]
+    },
+    {
+      "id": "concept-pronouns",
+      "type": "concept",
+      "title": "4. Personal pronouns: mich or mir?",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Person",
+            "Akkusativ",
+            "Dativ"
+          ],
+          "rows": [
+            [
+              "ich",
+              "mich",
+              "mir"
+            ],
+            [
+              "du",
+              "dich",
+              "dir"
+            ],
+            [
+              "er",
+              "ihn",
+              "ihm"
+            ],
+            [
+              "sie",
+              "sie",
+              "ihr"
+            ],
+            [
+              "es",
+              "es",
+              "ihm"
+            ],
+            [
+              "wir",
+              "uns",
+              "uns"
+            ],
+            [
+              "ihr",
+              "euch",
+              "euch"
+            ],
+            [
+              "sie/Sie",
+              "sie/Sie",
+              "ihnen/Ihnen"
+            ]
+          ]
+        },
+        {
+          "type": "sentence",
+          "german": "Kannst du mich hören?",
+          "translation": "Can you hear me?",
+          "note": "hören + accusative."
+        },
+        {
+          "type": "sentence",
+          "german": "Kannst du mir antworten?",
+          "translation": "Can you answer me?",
+          "note": "antworten + dative."
+        },
+        {
+          "type": "paragraph",
+          "text": "With two objects, the person receiving something is often dative and the thing is accusative: Ich schicke dir die Datei. If both objects are pronouns, the usual order is accusative before dative: Ich schicke sie dir."
+        }
+      ]
+    },
+    {
+      "id": "examples-context",
+      "type": "examples",
+      "title": "5. Cases in everyday and workplace situations",
+      "examples": [
+        {
+          "german": "Ich kaufe einen neuen Laptop.",
+          "translation": "I am buying a new laptop.",
+          "note": "kaufen + accusative."
+        },
+        {
+          "german": "Der Techniker erklärt dem Kunden das Problem.",
+          "translation": "The technician explains the problem to the customer.",
+          "note": "dem Kunden = dative recipient; das Problem = accusative thing explained."
+        },
+        {
+          "german": "Kannst du mir die Adresse schicken?",
+          "translation": "Can you send me the address?",
+          "note": "mir = recipient; die Adresse = thing sent."
+        },
+        {
+          "german": "Ich warte auf den Bus.",
+          "translation": "I am waiting for the bus.",
+          "note": "auf is accusative in this fixed expression warten auf."
+        },
+        {
+          "german": "Wir danken unseren Kolleginnen.",
+          "translation": "We thank our colleagues.",
+          "note": "danken + dative plural."
+        },
+        {
+          "german": "Die Rechnung gehört meinem Vermieter.",
+          "translation": "The invoice belongs to my landlord.",
+          "note": "gehören + dative."
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "type": "practice",
+      "title": "6. Guided practice",
+      "exerciseIds": [
+        "ex02-mc-01",
+        "ex02-mc-02",
+        "ex02-fill-01",
+        "ex02-fill-02",
+        "ex02-order-01",
+        "ex02-correct-01",
+        "ex02-translate-01",
+        "ex02-translate-02"
+      ]
+    },
+    {
+      "id": "application",
+      "type": "application",
+      "title": "7. Use cases to get things done",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "You are at an electronics shop in Munich. Ask an employee for help, explain what you need and ask whether they can show you a product."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Ich suche ...",
+            "Können Sie mir ... zeigen?",
+            "Können Sie mir den Unterschied erklären?",
+            "Ich brauche ...",
+            "Das Gerät gefällt mir, aber ..."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Then imagine you are messaging a colleague. Ask them to send you a document and thank them when they do: 'Kannst du mir die Datei schicken? Vielen Dank, das hilft mir sehr.'"
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "type": "speaking",
+      "title": "8. Speaking challenge",
+      "prompt": {
+        "title": "Im Geschäft und im Büro",
+        "scenario": "You need help choosing a device in a shop, then you ask a colleague to send you a document.",
+        "preparationSeconds": 45,
+        "speakingSeconds": 120,
+        "instructions": [
+          "Ask a shop assistant to show you a product.",
+          "Explain what you need and ask the assistant to explain one feature.",
+          "Use at least two dative verbs, such as helfen, gefallen or gehören.",
+          "Ask a colleague to send you a file and thank them.",
+          "Do not read a prepared script; respond as naturally as possible."
+        ],
+        "selfAssessment": [
+          "I used accusative articles correctly with at least two verbs.",
+          "I used a dative verb and the correct pronoun.",
+          "I distinguished the recipient from the thing being sent.",
+          "I could ask for help and respond naturally."
+        ],
+        "chatGPTPrompt": "Act as my A2 German role-play partner. First, you are an employee in an electronics shop in Munich. Help me choose a device. Ask one question at a time and react naturally. Then switch roles: you are my colleague and I need to ask you to send me a file. Focus on accusative and dative objects, especially mir/mich, dir/dich and common dative verbs. Correct only important mistakes briefly, explain in English, and give a natural alternative. Finish with my three most important case-related errors."
+      }
+    },
+    {
+      "id": "review",
+      "type": "review",
+      "title": "9. Review and completion",
+      "checklist": [
+        "I can explain the difference between accusative and dative objects.",
+        "I know the masculine article changes: der, den, dem.",
+        "I can use common accusative and dative verbs.",
+        "I can choose mich/mir and dich/dir correctly in familiar sentences.",
+        "I completed the speaking role-play aloud."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex02-mc-01",
+      "type": "multiple_choice",
+      "prompt": "Choose the correct sentence: 'I see the man.'",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ich sehe der Mann."
+        },
+        {
+          "id": "b",
+          "text": "Ich sehe den Mann."
+        },
+        {
+          "id": "c",
+          "text": "Ich sehe dem Mann."
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "sehen takes an accusative object. Masculine 'der Mann' becomes 'den Mann' in the accusative."
+    },
+    {
+      "id": "ex02-mc-02",
+      "type": "multiple_choice",
+      "prompt": "Choose the correct sentence: 'Can you help me?'",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kannst du mich helfen?"
+        },
+        {
+          "id": "b",
+          "text": "Kannst du mir helfen?"
+        },
+        {
+          "id": "c",
+          "text": "Kannst du mein helfen?"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "helfen always takes the dative: mir."
+    },
+    {
+      "id": "ex02-fill-01",
+      "type": "fill_blank",
+      "prompt": "Ich spreche mit ___ Kollegin. (the colleague, feminine)",
+      "acceptedAnswers": [
+        "der"
+      ],
+      "caseSensitive": false,
+      "explanation": "mit always takes the dative. The dative feminine article is 'der'."
+    },
+    {
+      "id": "ex02-fill-02",
+      "type": "fill_blank",
+      "prompt": "Der Kollege schickt ___ die E-Mail. (to me)",
+      "acceptedAnswers": [
+        "mir"
+      ],
+      "caseSensitive": false,
+      "explanation": "The recipient is dative: mir. The thing sent is the accusative object: die E-Mail."
+    },
+    {
+      "id": "ex02-order-01",
+      "type": "sentence_order",
+      "prompt": "Arrange a natural sentence: 'The technician explains the problem to the customer.'",
+      "tokens": [
+        {
+          "id": "t1",
+          "text": "Der Techniker"
+        },
+        {
+          "id": "t2",
+          "text": "erklärt"
+        },
+        {
+          "id": "t3",
+          "text": "dem Kunden"
+        },
+        {
+          "id": "t4",
+          "text": "das Problem."
+        }
+      ],
+      "acceptedOrders": [
+        [
+          "t1",
+          "t2",
+          "t3",
+          "t4"
+        ]
+      ],
+      "explanation": "The recipient 'dem Kunden' is dative and the thing explained 'das Problem' is accusative."
+    },
+    {
+      "id": "ex02-correct-01",
+      "type": "error_correction",
+      "prompt": "Correct the case: 'Ich danke meinen Kollegen.'",
+      "sourceSentence": "Ich danke meinen Kollegen.",
+      "acceptedCorrections": [
+        "Ich danke meinem Kollegen."
+      ],
+      "modelCorrection": "Ich danke meinem Kollegen.",
+      "explanation": "For a singular masculine colleague, danken takes the dative: meinem Kollegen. Note: 'meinen Kollegen' can also be correct as dative plural, so this prompt is specifically intended to describe one colleague."
+    },
+    {
+      "id": "ex02-translate-01",
+      "type": "translation",
+      "prompt": "Translate into German: Can you send me the document?",
+      "acceptedAnswers": [
+        "Kannst du mir das Dokument schicken?",
+        "Kannst du mir das Dokument senden?"
+      ],
+      "modelAnswer": "Kannst du mir das Dokument schicken?",
+      "explanation": "The recipient 'mir' is dative; the thing sent 'das Dokument' is accusative. schicken and senden are both natural."
+    },
+    {
+      "id": "ex02-translate-02",
+      "type": "translation",
+      "prompt": "Translate into German: I am looking for my keys.",
+      "acceptedAnswers": [
+        "Ich suche meine Schlüssel."
+      ],
+      "modelAnswer": "Ich suche meine Schlüssel.",
+      "explanation": "suchen takes an accusative object. 'Schlüssel' is plural, so the possessive form is 'meine'."
+    }
+  ]
+}
