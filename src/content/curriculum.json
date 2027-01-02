@@ -44,7 +44,7 @@
       "level": "A2",
       "track": "grammar",
       "durationMinutes": 40,
-      "published": false,
+      "published": true,
       "contentFile": "chapter-04-perfekt.json"
     },
     {
@@ -55,7 +55,7 @@
       "level": "A2-B1",
       "track": "grammar",
       "durationMinutes": 40,
-      "published": false,
+      "published": true,
       "contentFile": "chapter-05-praeteritum.json"
     },
     {

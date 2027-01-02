@@ -1,0 +1,515 @@
+{
+  "schemaVersion": 1,
+  "id": "chapter-04",
+  "title": "Perfekt",
+  "subtitle": "Talking about past events",
+  "level": "A2",
+  "track": "grammar",
+  "durationMinutes": 40,
+  "learningObjectives": [
+    "Understand when and why Perfekt is used in everyday spoken German.",
+    "Form Perfekt using haben and sein with the auxiliary in position two and the past participle at the end.",
+    "Build regular, irregular, separable and inseparable past participles accurately.",
+    "Recognise movement and change-of-state verbs that require sein.",
+    "Form questions and negative sentences in Perfekt.",
+    "Describe yesterday, last weekend, previous experiences and completed activities aloud."
+  ],
+  "sections": [
+    {
+      "id": "concept-when-structure",
+      "type": "concept",
+      "title": "1. When to use Perfekt and how it is built",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Perfekt is the standard tense for talking about completed past events in everyday spoken German. Whether you are talking about yesterday, last weekend, or an experience last year, Perfekt is usually the most natural choice in conversation."
+        },
+        {
+          "type": "paragraph",
+          "text": "Perfekt forms a sentence bracket (Satzklammer): the conjugated auxiliary verb (haben or sein) occupies position two, and the past participle (Partizip II) goes to the very end of the clause."
+        },
+        {
+          "type": "table",
+          "headers": ["Position 1", "Position 2 (Auxiliary)", "Middle field", "End (Partizip II)"],
+          "rows": [
+            ["Ich", "habe", "gestern lange", "gearbeitet."],
+            ["Gestern", "habe", "ich mit Freunden", "gegessen."],
+            ["Am Wochenende", "sind", "wir nach München", "gefahren."],
+            ["Im Kurs", "hat", "sie viel Neues", "gelernt."]
+          ]
+        },
+        {
+          "type": "sentence",
+          "german": "Ich habe gestern einen interessanten Film gesehen.",
+          "translation": "I watched an interesting film yesterday.",
+          "note": "'habe' is conjugated in position two; 'gesehen' goes to the end."
+        },
+        {
+          "type": "sentence",
+          "german": "Gestern habe ich im Büro an einem neuen Projekt gearbeitet.",
+          "translation": "Yesterday I worked on a new project at the office.",
+          "note": "Starting with 'Gestern' keeps 'habe' in position two, followed by 'ich'."
+        },
+        {
+          "type": "sentence",
+          "german": "Am Samstag sind wir mit dem Zug nach Augsburg gefahren.",
+          "translation": "On Saturday we travelled to Augsburg by train.",
+          "note": "Movement from A to B uses 'sein' (sind) + participle 'gefahren'."
+        },
+        {
+          "type": "sentence",
+          "german": "Letzten Monat habe ich eine neue Wohnung in Deutschland gefunden.",
+          "translation": "Last month I found a new apartment in Germany.",
+          "note": "Completed past milestone expressed naturally in Perfekt."
+        },
+        {
+          "type": "sentence",
+          "german": "Nach der Vorlesung haben wir zusammen in der Mensa gegessen.",
+          "translation": "After the lecture we ate together in the university cafeteria.",
+          "note": "University context with 'haben' in position two and 'gegessen' at the end."
+        },
+        {
+          "type": "sentence",
+          "german": "Im Urlaub haben meine Freunde und ich viele Fotos gemacht.",
+          "translation": "On holiday my friends and I took many photos.",
+          "note": "Subject 'meine Freunde und ich' takes plural 'haben'."
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "title": "Common mistake",
+          "text": "Incorrect: Ich habe gegessen gestern Pizza. Correct: Ich habe gestern Pizza gegessen. Do not place the past participle right next to haben or sein—always send it to the end of the clause."
+        }
+      ]
+    },
+    {
+      "id": "concept-participles",
+      "type": "concept",
+      "title": "2. Regular, irregular and separable past participles",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Most German past participles follow one of four clear patterns. Learning these patterns makes it much easier to form Perfekt quickly while speaking."
+        },
+        {
+          "type": "table",
+          "headers": ["Verb group", "Pattern", "Examples"],
+          "rows": [
+            ["Regular verbs", "ge- + stem + -t", "machen → gemacht, lernen → gelernt, kaufen → gekauft"],
+            ["Irregular verbs", "ge- + stem (often vowel change) + -en", "trinken → getrunken, schreiben → geschrieben, sprechen → gesprochen"],
+            ["Separable verbs", "prefix + -ge- + stem + -t/-en", "einkaufen → eingekauft, aufstehen → aufgestanden, anrufen → angerufen"],
+            ["Inseparable (be-, ver-, er-, ent-) & -ieren", "NO ge-", "besuchen → besucht, verstehen → verstanden, studieren → studiert, telefonieren → telefoniert"]
+          ]
+        },
+        {
+          "type": "sentence",
+          "german": "Ich habe gestern Abend für die ganze Woche eingekauft.",
+          "translation": "Yesterday evening I did the grocery shopping for the whole week.",
+          "note": "Separable verb 'einkaufen' puts '-ge-' between prefix and stem: eingekauft."
+        },
+        {
+          "type": "sentence",
+          "german": "Vormittags habe ich meine Kollegin kurz angerufen.",
+          "translation": "In the morning I briefly called my colleague.",
+          "note": "Separable irregular verb 'anrufen' → angerufen."
+        },
+        {
+          "type": "sentence",
+          "german": "Ich habe zwei Jahre lang Ingenieurwesen studiert.",
+          "translation": "I studied engineering for two years.",
+          "note": "Verbs ending in '-ieren' never add 'ge-': studiert."
+        },
+        {
+          "type": "sentence",
+          "german": "Am Wochenende haben wir meine Familie in Stuttgart besucht.",
+          "translation": "At the weekend we visited my family in Stuttgart.",
+          "note": "Inseparable prefix 'be-' takes no 'ge-': besucht."
+        },
+        {
+          "type": "sentence",
+          "german": "Im Meeting habe ich fast alles gut verstanden.",
+          "translation": "In the meeting I understood almost everything well.",
+          "note": "Inseparable prefix 'ver-' takes no 'ge-': verstanden."
+        },
+        {
+          "type": "sentence",
+          "german": "Nach der Arbeit habe ich einen langen Bericht geschrieben.",
+          "translation": "After work I wrote a long report.",
+          "note": "Irregular verb 'schreiben' changes vowel and ends in '-en': geschrieben."
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "title": "Common mistake",
+          "text": "Incorrect: Ich habe Deutsch gestudiert / Ich habe meine Freunde gebesucht. Correct: Ich habe Deutsch studiert / Ich habe meine Freunde besucht. Never add 'ge-' to -ieren verbs or verbs with inseparable prefixes (be-, ver-, er-, ent-, zer-)."
+        }
+      ]
+    },
+    {
+      "id": "concept-haben-sein",
+      "type": "concept",
+      "title": "3. Choosing haben or sein",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Most verbs form Perfekt with haben—especially any verb that takes a direct accusative object. Use sein for verbs that express movement from one place to another, a change of state, plus three high-frequency exceptions: sein, bleiben and passieren."
+        },
+        {
+          "type": "table",
+          "headers": ["Use haben (default)", "Use sein (movement / change of state / exceptions)"],
+          "rows": [
+            ["machen, arbeiten, lernen, kochen", "gehen → gegangen, fahren → gefahren, fliegen → geflogen"],
+            ["kaufen, essen, trinken, lesen, schreiben", "kommen → gekommen, reisen → gereist, laufen → gelaufen"],
+            ["sehen, hören, sprechen, telefonieren", "aufstehen → aufgestanden, einschlafen → eingeschlafen, werden → geworden"],
+            ["All reflexive verbs (e.g. sich treffen)", "Exceptions: sein → gewesen, bleiben → geblieben, passieren → passiert"]
+          ]
+        },
+        {
+          "type": "sentence",
+          "german": "Gestern Morgen bin ich schon um halb sieben aufgestanden.",
+          "translation": "Yesterday morning I got up at half past six.",
+          "note": "'aufstehen' is a change of state (and separable) → bin aufgestanden."
+        },
+        {
+          "type": "sentence",
+          "german": "Danach bin ich mit dem Fahrrad zur Arbeit gefahren.",
+          "translation": "After that I cycled to work.",
+          "note": "'fahren' expresses movement from A to B → bin gefahren."
+        },
+        {
+          "type": "sentence",
+          "german": "Letztes Jahr bin ich zum ersten Mal nach Deutschland geflogen.",
+          "translation": "Last year I flew to Germany for the first time.",
+          "note": "'fliegen' expresses movement to a destination → bin geflogen."
+        },
+        {
+          "type": "sentence",
+          "german": "Am Sonntag sind wir wegen des Regens zu Hause geblieben.",
+          "translation": "On Sunday we stayed at home because of the rain.",
+          "note": "'bleiben' has no movement, but it is a key exception that always takes 'sein'."
+        },
+        {
+          "type": "sentence",
+          "german": "Was ist gestern auf dem Weg ins Büro passiert?",
+          "translation": "What happened yesterday on the way to the office?",
+          "note": "'passieren' always takes 'sein' (and no 'ge-' because of '-ieren')."
+        },
+        {
+          "type": "sentence",
+          "german": "Am Abend habe ich noch gekocht und mit meiner Mutter telefoniert.",
+          "translation": "In the evening I still cooked and spoke on the phone with my mother.",
+          "note": "Both 'kochen' and 'telefonieren' take 'haben'."
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "title": "Common mistake",
+          "text": "Incorrect: Ich habe nach Berlin gefahren. / Ich habe zu Hause geblieben. Correct: Ich bin nach Berlin gefahren. / Ich bin zu Hause geblieben. Always check whether the verb describes movement to a destination, a change of state, or belongs to sein/bleiben/passieren."
+        }
+      ]
+    },
+    {
+      "id": "concept-questions-negation",
+      "type": "concept",
+      "title": "4. Questions and negation in Perfekt",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Questions and negative sentences in Perfekt follow the exact same word-order rules from Chapter 01. The conjugated auxiliary (haben or sein) stays in position two for W-questions and position one for yes/no questions, while the past participle remains at the end."
+        },
+        {
+          "type": "sentence",
+          "german": "Was hast du gestern nach der Arbeit gemacht?",
+          "translation": "What did you do yesterday after work?",
+          "note": "W-question: question word + auxiliary 'hast' + subject 'du' + ... + participle."
+        },
+        {
+          "type": "sentence",
+          "german": "Wann bist du gestern Abend nach Hause gekommen?",
+          "translation": "When did you get home yesterday evening?",
+          "note": "W-question with 'sein' for movement verb 'kommen'."
+        },
+        {
+          "type": "sentence",
+          "german": "Hast du die E-Mail vom Kunden schon gelesen?",
+          "translation": "Have you already read the email from the customer?",
+          "note": "Yes/no question starts directly with the auxiliary 'Hast'."
+        },
+        {
+          "type": "sentence",
+          "german": "Seid ihr am Wochenende in die Berge gefahren?",
+          "translation": "Did you (plural) go to the mountains at the weekend?",
+          "note": "Yes/no question with 'sein' (Seid ihr ... gefahren?)."
+        },
+        {
+          "type": "sentence",
+          "german": "Ich habe gestern leider nicht viel geschlafen.",
+          "translation": "Unfortunately I did not sleep much yesterday.",
+          "note": "'nicht' comes before the participle at the end."
+        },
+        {
+          "type": "sentence",
+          "german": "Am Samstag habe ich keinen Sport gemacht, weil ich müde war.",
+          "translation": "On Saturday I did not do any sport because I was tired.",
+          "note": "Use 'kein-' to negate a noun without an article ('Sport' → 'keinen Sport')."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "title": "Keep the participle at the end",
+          "text": "Even when you add 'nicht', 'noch nicht' or 'kein-', the past participle stays anchored at the very end of the main clause: Ich habe das Buch noch nicht gelesen."
+        }
+      ]
+    },
+    {
+      "id": "examples-past-life",
+      "type": "examples",
+      "title": "5. Everyday, work, travel and weekend examples",
+      "examples": [
+        {
+          "german": "Gestern habe ich eine neue Winterjacke im Zentrum gekauft.",
+          "translation": "Yesterday I bought a new winter jacket in the city centre.",
+          "note": "Shopping context with regular participle 'gekauft'."
+        },
+        {
+          "german": "Im Büro haben wir drei Stunden lang über den Zeitplan diskutiert.",
+          "translation": "At the office we discussed the schedule for three hours.",
+          "note": "Workplace context with '-ieren' verb 'diskutiert' (no 'ge-')."
+        },
+        {
+          "german": "An der Universität habe ich letzte Woche meine Präsentation gehalten.",
+          "translation": "At university I gave my presentation last week.",
+          "note": "Natural collocation: 'eine Präsentation halten' → 'habe ... gehalten'."
+        },
+        {
+          "german": "In meinem ersten Jahr in Deutschland habe ich viele nette Leute kennengelernt.",
+          "translation": "In my first year in Germany I met many nice people.",
+          "note": "Separable verb 'kennenlernen' → 'kennengelernt'."
+        },
+        {
+          "german": "Am Sonntag sind wir früh aufgestanden und an den See gefahren.",
+          "translation": "On Sunday we got up early and drove to the lake.",
+          "note": "Two 'sein' participles sharing one auxiliary 'sind'."
+        },
+        {
+          "german": "Im Urlaub habe ich nicht gearbeitet, sondern endlich mal ein gutes Buch gelesen.",
+          "translation": "On holiday I did not work, but finally read a good book.",
+          "note": "Contrastive negation with 'nicht ... sondern ...'."
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "type": "practice",
+      "title": "6. Guided practice",
+      "exerciseIds": [
+        "ex-c4-mc-01",
+        "ex-c4-mc-02",
+        "ex-c4-mc-03",
+        "ex-c4-fill-01",
+        "ex-c4-fill-02",
+        "ex-c4-fill-03",
+        "ex-c4-order-01",
+        "ex-c4-order-02",
+        "ex-c4-correct-01",
+        "ex-c4-translate-01",
+        "ex-c4-translate-02"
+      ]
+    },
+    {
+      "id": "application",
+      "type": "application",
+      "title": "7. Tell the story of your yesterday",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Walk through yesterday in chronological order and say at least five complete Perfekt sentences aloud. Pay attention to whether each verb needs haben or sein, and keep the participle at the end."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Gestern Morgen bin ich um ... aufgestanden.",
+            "Danach habe ich ... und bin ... gefahren / gegangen.",
+            "Bei der Arbeit / An der Uni habe ich ...",
+            "Am Nachmittag habe ich eingekauft / ... erledigt.",
+            "Am Abend habe ich nicht ..., sondern ..."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "type": "speaking",
+      "title": "8. Speaking challenge",
+      "prompt": {
+        "title": "Was hast du gestern gemacht?",
+        "scenario": "A colleague or friend asks how your day was yesterday and what you did last weekend. Describe your previous day in chronological order and be ready to answer follow-up questions.",
+        "preparationSeconds": 60,
+        "speakingSeconds": 90,
+        "instructions": [
+          "Describe your day yesterday from morning to evening using time connectors (zuerst, danach, am Nachmittag, am Abend).",
+          "Use both 'haben' and 'sein' verbs accurately (e.g. aufstehen, fahren/gehen, arbeiten, kochen).",
+          "Include at least one separable verb (such as einkaufen, aufstehen, anrufen or fernsehen).",
+          "Mention one thing you did NOT do yesterday using 'nicht' or 'kein-'.",
+          "Finish by asking your conversation partner one question in Perfekt about their day or weekend."
+        ],
+        "selfAssessment": [
+          "I kept the auxiliary verb (haben/sein) in position two and the past participle at the end.",
+          "I chose sein correctly for movement and change-of-state verbs.",
+          "I formed at least one separable or inseparable participle correctly.",
+          "I connected my day in clear chronological order without reading a prepared script.",
+          "I asked a natural follow-up question in Perfekt."
+        ],
+        "chatGPTPrompt": "Act as my A2 German conversation partner. Start by asking me 'Was hast du gestern gemacht?' and have a natural conversation with me about yesterday and my past weekend. Speak German by default, ask one follow-up question at a time, and let me answer in full sentences. Pay special attention to Perfekt word order (Satzklammer), choosing haben vs. sein, separable/inseparable participles, and questions/negation. After each reply, briefly correct any important errors and offer one natural spoken alternative. At the end, summarise my top three areas to practise."
+      }
+    },
+    {
+      "id": "review",
+      "type": "review",
+      "title": "9. Review and completion",
+      "checklist": [
+        "I know when to use Perfekt in everyday spoken German.",
+        "I can build the sentence bracket with haben/sein in position two and the participle at the end.",
+        "I can form regular, irregular, separable and -ieren/inseparable past participles.",
+        "I know which verbs take sein (movement, change of state, sein/bleiben/passieren).",
+        "I can form questions and negative sentences in Perfekt.",
+        "I completed the 'Was hast du gestern gemacht?' speaking challenge aloud."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-c4-mc-01",
+      "type": "multiple_choice",
+      "prompt": "Choose the sentence with correct Perfekt word order.",
+      "options": [
+        { "id": "a", "text": "Ich habe gesprochen gestern mit meinem Team." },
+        { "id": "b", "text": "Ich habe gestern mit meinem Team gesprochen." },
+        { "id": "c", "text": "Gestern ich habe mit meinem Team gesprochen." }
+      ],
+      "correctOptionIds": ["b"],
+      "explanation": "In Perfekt, the conjugated auxiliary 'habe' is in position two and the past participle 'gesprochen' goes to the very end of the clause."
+    },
+    {
+      "id": "ex-c4-mc-02",
+      "type": "multiple_choice",
+      "prompt": "Choose the grammatically correct sentence for a weekend trip.",
+      "options": [
+        { "id": "a", "text": "Am Wochenende haben wir nach Salzburg gefahren." },
+        { "id": "b", "text": "Am Wochenende sind wir nach Salzburg gefahren." },
+        { "id": "c", "text": "Am Wochenende sind wir nach Salzburg gefahrt." }
+      ],
+      "correctOptionIds": ["b"],
+      "explanation": "'fahren' expresses movement from A to B, so it takes 'sein' (sind), and its irregular participle is 'gefahren'."
+    },
+    {
+      "id": "ex-c4-mc-03",
+      "type": "multiple_choice",
+      "prompt": "Choose the sentence with the correct past participles.",
+      "options": [
+        { "id": "a", "text": "Ich habe im Supermarkt geeinkauft und danach getelefoniert." },
+        { "id": "b", "text": "Ich habe im Supermarkt eingekauft und danach telefoniert." },
+        { "id": "c", "text": "Ich bin im Supermarkt eingekauft und danach telefoniert." }
+      ],
+      "correctOptionIds": ["b"],
+      "explanation": "Separable 'einkaufen' places '-ge-' after the prefix (eingekauft), '-ieren' verbs take no 'ge-' (telefoniert), and both verbs use 'haben'."
+    },
+    {
+      "id": "ex-c4-fill-01",
+      "type": "fill_blank",
+      "prompt": "Choose habe or bin: Gestern Morgen ___ ich um sieben Uhr aufgestanden.",
+      "acceptedAnswers": ["bin"],
+      "caseSensitive": false,
+      "explanation": "'aufstehen' describes a change of state (from lying/sleeping to standing), so it forms Perfekt with 'sein' (ich bin aufgestanden)."
+    },
+    {
+      "id": "ex-c4-fill-02",
+      "type": "fill_blank",
+      "prompt": "Choose haben or sind: Am Sonntag ___ wir wegen des Regens zu Hause geblieben.",
+      "acceptedAnswers": ["sind"],
+      "caseSensitive": false,
+      "explanation": "'bleiben' is a key exception that always forms Perfekt with 'sein' (wir sind geblieben)."
+    },
+    {
+      "id": "ex-c4-fill-03",
+      "type": "fill_blank",
+      "prompt": "Complete with the past participle of 'schreiben': Ich habe gestern eine wichtige E-Mail ___.",
+      "acceptedAnswers": ["geschrieben"],
+      "caseSensitive": false,
+      "explanation": "'schreiben' is an irregular verb whose past participle is 'geschrieben'."
+    },
+    {
+      "id": "ex-c4-order-01",
+      "type": "sentence_order",
+      "prompt": "Arrange the elements into a natural Perfekt sentence.",
+      "tokens": [
+        { "id": "t1", "text": "Gestern" },
+        { "id": "t2", "text": "habe" },
+        { "id": "t3", "text": "ich" },
+        { "id": "t4", "text": "meine Freunde" },
+        { "id": "t5", "text": "getroffen." }
+      ],
+      "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+      "explanation": "Time phrase 'Gestern' is in position one, auxiliary 'habe' in position two, subject 'ich' after the verb, and participle 'getroffen' at the end."
+    },
+    {
+      "id": "ex-c4-order-02",
+      "type": "sentence_order",
+      "prompt": "Arrange the elements into a yes/no question in Perfekt.",
+      "tokens": [
+        { "id": "t1", "text": "Bist" },
+        { "id": "t2", "text": "du" },
+        { "id": "t3", "text": "mit dem Zug" },
+        { "id": "t4", "text": "nach Hamburg" },
+        { "id": "t5", "text": "gefahren?" }
+      ],
+      "acceptedOrders": [
+        ["t1", "t2", "t3", "t4", "t5"],
+        ["t1", "t2", "t4", "t3", "t5"]
+      ],
+      "explanation": "A yes/no question starts with the auxiliary 'Bist', followed by the subject 'du', the middle details, and the participle 'gefahren' at the end."
+    },
+    {
+      "id": "ex-c4-correct-01",
+      "type": "error_correction",
+      "prompt": "Correct the auxiliary verb error in this sentence.",
+      "sourceSentence": "Ich habe gestern nach München gefahren.",
+      "acceptedCorrections": [
+        "Ich bin gestern nach München gefahren."
+      ],
+      "modelCorrection": "Ich bin gestern nach München gefahren.",
+      "explanation": "'fahren' expresses movement to a destination (nach München), so it must use 'sein' (bin) instead of 'haben'."
+    },
+    {
+      "id": "ex-c4-translate-01",
+      "type": "translation",
+      "prompt": "Translate into German: Yesterday I went shopping and cooked dinner.",
+      "acceptedAnswers": [
+        "Gestern habe ich eingekauft und Abendessen gekocht.",
+        "Ich habe gestern eingekauft und Abendessen gekocht.",
+        "Gestern bin ich einkaufen gegangen und habe Abendessen gekocht."
+      ],
+      "modelAnswer": "Gestern habe ich eingekauft und Abendessen gekocht.",
+      "explanation": "Starting with 'Gestern' puts 'habe' in position two. Both 'einkaufen' (eingekauft) and 'kochen' (gekocht) use 'haben'."
+    },
+    {
+      "id": "ex-c4-translate-02",
+      "type": "translation",
+      "prompt": "Translate into German: What did you (informal) do last weekend?",
+      "acceptedAnswers": [
+        "Was hast du letztes Wochenende gemacht?",
+        "Was hast du am letzten Wochenende gemacht?"
+      ],
+      "modelAnswer": "Was hast du letztes Wochenende gemacht?",
+      "explanation": "A W-question in Perfekt follows: question word ('Was') + auxiliary ('hast') + subject ('du') + time phrase + participle ('gemacht') at the end."
+    }
+  ],
+  "completionChecklist": [
+    "I know when to use Perfekt in everyday spoken German.",
+    "I can build the sentence bracket with haben/sein in position two and the participle at the end.",
+    "I can form regular, irregular, separable and -ieren/inseparable past participles.",
+    "I know which verbs take sein (movement, change of state, sein/bleiben/passieren).",
+    "I can form questions and negative sentences in Perfekt.",
+    "I completed the 'Was hast du gestern gemacht?' speaking challenge aloud."
+  ]
+}

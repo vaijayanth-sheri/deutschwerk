@@ -2,21 +2,19 @@ import { describe, expect, it } from 'vitest';
 import { getCurriculum, loadChapter, validateChapter } from './contentLoader';
 
 describe('contentLoader', () => {
-  it('loads the curriculum with published chapters 01 through 03', () => {
+  it('loads the curriculum with published chapters 01 through 05', () => {
     const curriculum = getCurriculum();
     expect(curriculum.courseTitle).toBe('DeutschWerk');
     expect(curriculum.chapters.length).toBeGreaterThan(0);
-    expect(curriculum.chapters[0]?.id).toBe('chapter-01');
-    expect(curriculum.chapters[0]?.published).toBe(true);
-    expect(curriculum.chapters[1]?.id).toBe('chapter-02');
-    expect(curriculum.chapters[1]?.published).toBe(true);
-    expect(curriculum.chapters[2]?.id).toBe('chapter-03');
-    expect(curriculum.chapters[2]?.published).toBe(true);
+    for (const id of ['chapter-01', 'chapter-02', 'chapter-03', 'chapter-04', 'chapter-05']) {
+      const chapter = curriculum.chapters.find((c) => c.id === id);
+      expect(chapter?.published).toBe(true);
+    }
   });
 
   it('loads every published chapter and verifies all referenced exercises exist', () => {
     const published = getCurriculum().chapters.filter((c) => c.published);
-    expect(published.length).toBeGreaterThanOrEqual(3);
+    expect(published.length).toBeGreaterThanOrEqual(5);
 
     for (const meta of published) {
       const result = loadChapter(meta.id);
@@ -47,7 +45,7 @@ describe('contentLoader', () => {
   });
 
   it('returns unpublished for planned chapters', () => {
-    const result = loadChapter('chapter-04');
+    const result = loadChapter('chapter-06');
     expect(result.ok).toBe(false);
     if (!result.ok) {
       expect(result.reason).toBe('unpublished');

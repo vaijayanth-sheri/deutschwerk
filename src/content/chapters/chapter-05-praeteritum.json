@@ -1,0 +1,515 @@
+{
+  "schemaVersion": 1,
+  "id": "chapter-05",
+  "title": "Präteritum",
+  "subtitle": "Common past-tense forms",
+  "level": "A2-B1",
+  "track": "grammar",
+  "durationMinutes": 40,
+  "learningObjectives": [
+    "Understand the practical difference between Perfekt and Präteritum.",
+    "Recognise when Präteritum is commonly used in both spoken and written German.",
+    "Use Präteritum forms of sein and haben confidently.",
+    "Use all six modal verbs (können, müssen, wollen, sollen, dürfen, mögen) in Präteritum.",
+    "Understand regular Präteritum endings and recognise common irregular forms.",
+    "Combine Präteritum and Perfekt naturally when describing earlier life and experiences."
+  ],
+  "sections": [
+    {
+      "id": "concept-perfekt-vs-praeteritum",
+      "type": "concept",
+      "title": "1. Perfekt vs. Präteritum in real German",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Both Perfekt and Präteritum talk about the past—the difference is not about how long ago an event happened. In everyday spoken German, Perfekt is generally preferred for most action verbs, while Präteritum is the natural everyday choice for sein, haben, modal verbs, and a few very frequent verbs (such as es gab, ich wusste, ich dachte)."
+        },
+        {
+          "type": "paragraph",
+          "text": "In written narratives—such as news articles, reports, biographies and books—Präteritum is used broadly across almost all verbs. Avoid the oversimplified rule that Präteritum is 'only for writing': native speakers use Präteritum constantly in conversation for states, circumstances and modal verbs."
+        },
+        {
+          "type": "table",
+          "headers": ["Context", "Typical choice", "Natural example"],
+          "rows": [
+            ["Everyday actions in speech", "Perfekt", "Gestern habe ich meine Freunde getroffen."],
+            ["sein, haben & modal verbs in speech", "Präteritum", "Das Wetter war toll, aber ich musste arbeiten."],
+            ["Background + event together", "Präteritum + Perfekt", "Ich hatte keine Zeit, deshalb habe ich abgesagt."],
+            ["News, stories, written reports", "Präteritum", "Die Besprechung begann um neun Uhr und dauerte zwei Stunden."]
+          ]
+        },
+        {
+          "type": "sentence",
+          "german": "Gestern war ich sehr müde, deshalb bin ich früh ins Bett gegangen.",
+          "translation": "Yesterday I was very tired, so I went to bed early.",
+          "note": "Präteritum for the state ('war') combined naturally with Perfekt for the action ('bin ... gegangen')."
+        },
+        {
+          "type": "sentence",
+          "german": "Ich wollte eigentlich zum Sport gehen, aber ich hatte zu viel Arbeit.",
+          "translation": "I actually wanted to go to exercise, but I had too much work.",
+          "note": "Both 'wollte' (modal) and 'hatte' (haben) are naturally in Präteritum in speech."
+        },
+        {
+          "type": "sentence",
+          "german": "In meiner Studentenzeit gab es dort ein kleines Café.",
+          "translation": "During my student days there was a small café there.",
+          "note": "'es gab' (from geben) is very common in spoken German."
+        },
+        {
+          "type": "sentence",
+          "german": "Das wusste ich leider nicht, sonst hätte ich dir sofort geschrieben.",
+          "translation": "Unfortunately I did not know that, otherwise I would have written to you right away.",
+          "note": "'ich wusste' is frequently heard in everyday conversation."
+        },
+        {
+          "type": "sentence",
+          "german": "Am Montag musste ich lange arbeiten, aber am Dienstag habe ich früher Feierabend gemacht.",
+          "translation": "On Monday I had to work late, but on Tuesday I finished work earlier.",
+          "note": "Präteritum for the modal verb ('musste') and Perfekt for the completed action ('habe ... gemacht')."
+        },
+        {
+          "type": "sentence",
+          "german": "Früher waren wir oft zusammen unterwegs.",
+          "translation": "In the past we were often out and about together.",
+          "note": "Describing an earlier routine or state with 'waren'."
+        },
+        {
+          "type": "callout",
+          "tone": "note",
+          "title": "Why combining both tenses matters",
+          "text": "If you use Perfekt for everything—even 'ich bin müde gewesen' and 'ich habe arbeiten müssen'—your German sounds heavy. Using Präteritum for sein, haben and modal verbs immediately makes your speech smoother and more natural."
+        }
+      ]
+    },
+    {
+      "id": "concept-sein-haben",
+      "type": "concept",
+      "title": "2. sein and haben in Präteritum",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "These two verbs are the foundation of spoken Präteritum. Notice an important pattern that applies to every German verb in Präteritum: the ich form and the er/sie/es form are always identical (no -e or -t ending difference)."
+        },
+        {
+          "type": "table",
+          "headers": ["Person", "sein (was / were)", "haben (had)"],
+          "rows": [
+            ["ich", "war", "hatte"],
+            ["du", "warst", "hattest"],
+            ["er / sie / es", "war", "hatte"],
+            ["wir", "waren", "hatten"],
+            ["ihr", "wart", "hattet"],
+            ["sie / Sie", "waren", "hatten"]
+          ]
+        },
+        {
+          "type": "sentence",
+          "german": "Die Besprechung war heute Morgen sehr produktiv.",
+          "translation": "The meeting this morning was very productive.",
+          "note": "Everyday workplace comment using 'war'."
+        },
+        {
+          "type": "sentence",
+          "german": "Letzte Woche hatte ich leider kaum Zeit für Hobbys.",
+          "translation": "Last week I unfortunately had hardly any time for hobbies.",
+          "note": "Natural spoken 'hatte' instead of heavier 'habe ... gehabt'."
+        },
+        {
+          "type": "sentence",
+          "german": "Wie war dein Wochenende in Berlin?",
+          "translation": "How was your weekend in Berlin?",
+          "note": "Standard everyday conversation question."
+        },
+        {
+          "type": "sentence",
+          "german": "Während des Studiums waren wir oft bis spät abends in der Bibliothek.",
+          "translation": "During our studies we were often in the library until late in the evening.",
+          "note": "University life described with 'waren'."
+        },
+        {
+          "type": "sentence",
+          "german": "Hattest du früher auch so einen langen Weg zur Arbeit?",
+          "translation": "Did you also have such a long commute to work in the past?",
+          "note": "Yes/no question starting directly with 'Hattest'."
+        },
+        {
+          "type": "sentence",
+          "german": "Als Kind war ich ziemlich schüchtern, aber ich hatte viele gute Freunde.",
+          "translation": "As a child I was quite shy, but I had many good friends.",
+          "note": "Talking about childhood naturally with 'war' and 'hatte'."
+        }
+      ]
+    },
+    {
+      "id": "concept-modals-praeteritum",
+      "type": "concept",
+      "title": "3. Modal verbs in Präteritum",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Modal verbs in the past are almost always used in Präteritum in spoken German. There is a very helpful shortcut: every modal verb that has an umlaut in the infinitive drops its umlaut in Präteritum and takes regular -te endings."
+        },
+        {
+          "type": "table",
+          "headers": ["Infinitive", "ich / er / sie / es", "wir / sie / Sie", "Meaning in past"],
+          "rows": [
+            ["können", "konnte", "konnten", "could / was able to"],
+            ["müssen", "musste", "mussten", "had to"],
+            ["wollen", "wollte", "wollten", "wanted to"],
+            ["sollen", "sollte", "sollten", "was supposed to"],
+            ["dürfen", "durfte", "durften", "was allowed to"],
+            ["mögen", "mochte", "mochten", "liked"]
+          ]
+        },
+        {
+          "type": "sentence",
+          "german": "Gestern konnte ich leider nicht pünktlich kommen, weil die S-Bahn Verspätung hatte.",
+          "translation": "Yesterday I unfortunately could not arrive on time because the S-Bahn was delayed.",
+          "note": "'können' drops its umlaut → 'konnte', with infinitive 'kommen' at the end."
+        },
+        {
+          "type": "sentence",
+          "german": "Vor der Prüfung musste ich jeden Tag vier Stunden lernen.",
+          "translation": "Before the exam I had to study four hours every day.",
+          "note": "'müssen' drops its umlaut → 'musste'."
+        },
+        {
+          "type": "sentence",
+          "german": "Nach dem Studium wollte ich unbedingt praktische Erfahrung sammeln.",
+          "translation": "After university I really wanted to gain practical experience.",
+          "note": "'wollen' → 'wollte' + infinitive 'sammeln' at the end."
+        },
+        {
+          "type": "sentence",
+          "german": "Ich sollte eigentlich gestern den Bericht fertigmachen.",
+          "translation": "I was actually supposed to finish the report yesterday.",
+          "note": "'sollen' → 'sollte' for an expectation or obligation."
+        },
+        {
+          "type": "sentence",
+          "german": "Als Kind durfte ich unter der Woche nicht lange aufbleiben.",
+          "translation": "As a child I was not allowed to stay up late on weekdays.",
+          "note": "'dürfen' drops its umlaut → 'durfte'."
+        },
+        {
+          "type": "sentence",
+          "german": "Früher mochte ich keinen Kaffee, aber heute trinke ich ihn jeden Morgen.",
+          "translation": "In the past I did not like coffee, but today I drink it every morning.",
+          "note": "'mögen' drops its umlaut → 'mochte' (here used directly with a noun, no infinitive needed)."
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "title": "Common mistake",
+          "text": "Incorrect: Ich könte nicht kommen. / Ich musste gestern länger gearbeitet. Correct: Ich konnte nicht kommen. / Ich musste gestern länger arbeiten. Drop the umlaut in konnte, musste, durfte, mochte, and always put the second verb in the infinitive—never a past participle."
+        }
+      ]
+    },
+    {
+      "id": "concept-regular-irregular",
+      "type": "concept",
+      "title": "4. Regular and common irregular Präteritum forms",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Regular verbs form Präteritum by adding -te, -test, -te, -ten, -tet, -ten to the stem (verbs whose stem ends in -t or -d insert an -e-, e.g., arbeitete). Irregular verbs change their stem vowel and have no ending in the ich and er/sie/es forms."
+        },
+        {
+          "type": "table",
+          "headers": ["Type", "Infinitive", "ich / er / sie / es", "wir / sie / Sie"],
+          "rows": [
+            ["Regular", "wohnen / machen", "wohnte / machte", "wohnten / machten"],
+            ["Regular (-t/-d stem)", "arbeiten / warten", "arbeitete / wartete", "arbeiteten / warteten"],
+            ["Irregular (very common)", "geben / gehen / kommen", "gab / ging / kam", "gaben / gingen / kamen"],
+            ["Irregular (very common)", "sehen / bleiben / finden", "sah / blieb / fand", "sahen / blieben / fanden"],
+            ["Mixed (vowel + -te)", "wissen / denken / bringen", "wusste / dachte / brachte", "wussten / dachten / brachten"]
+          ]
+        },
+        {
+          "type": "sentence",
+          "german": "Früher wohnte ich in einer kleinen WG in der Nähe der Universität.",
+          "translation": "In the past I lived in a small shared flat near the university.",
+          "note": "Regular verb 'wohnen' → 'wohnte'."
+        },
+        {
+          "type": "sentence",
+          "german": "Während meines Praktikums arbeitete ich in einem internationalen Team.",
+          "translation": "During my internship I worked in an international team.",
+          "note": "Stem ending in '-t' adds '-ete': arbeitete."
+        },
+        {
+          "type": "sentence",
+          "german": "Ich dachte, das Meeting beginnt erst um elf Uhr.",
+          "translation": "I thought the meeting did not start until eleven o'clock.",
+          "note": "'ich dachte' is very common in spoken German."
+        },
+        {
+          "type": "sentence",
+          "german": "Niemand wusste genau, warum der Zug ausfiel.",
+          "translation": "Nobody knew exactly why the train was cancelled.",
+          "note": "Mixed verb 'wissen' → 'wusste'; irregular 'ausfallen' → 'ausfiel'."
+        },
+        {
+          "type": "sentence",
+          "german": "In meiner Heimatstadt gab es damals noch keine U-Bahn.",
+          "translation": "In my hometown there was still no underground back then.",
+          "note": "'es gab' is the standard way to say 'there was / there were'."
+        },
+        {
+          "type": "sentence",
+          "german": "Er kam spät ins Büro, sah sofort das Problem und blieb bis abends.",
+          "translation": "He arrived late at the office, saw the problem immediately and stayed until evening.",
+          "note": "Typical written narrative sequence using irregular Präteritum forms (kam, sah, blieb)."
+        }
+      ]
+    },
+    {
+      "id": "examples-combining-tenses",
+      "type": "examples",
+      "title": "5. Combining Präteritum and Perfekt in conversation",
+      "examples": [
+        {
+          "german": "Als Kind wollte ich Pilot werden, aber später habe ich Informatik studiert.",
+          "translation": "As a child I wanted to become a pilot, but later I studied computer science.",
+          "note": "Präteritum for the childhood wish ('wollte'), Perfekt for the completed action ('habe ... studiert')."
+        },
+        {
+          "german": "Mein erster Tag im neuen Job war ziemlich stressig, aber die Kollegen haben mir sehr geholfen.",
+          "translation": "My first day in the new job was quite stressful, but the colleagues helped me a lot.",
+          "note": "State in Präteritum ('war') + concrete action in Perfekt ('haben ... geholfen')."
+        },
+        {
+          "german": "Letztes Wochenende wollten wir wandern gehen, aber das Wetter war zu schlecht.",
+          "translation": "Last weekend we wanted to go hiking, but the weather was too bad.",
+          "note": "Both 'wollten' (modal) and 'war' (sein) stay cleanly in Präteritum."
+        },
+        {
+          "german": "Ich konnte gestern Abend nicht anrufen, weil ich mein Handy im Büro vergessen habe.",
+          "translation": "I could not call yesterday evening because I forgot my phone at the office.",
+          "note": "Modal verb in Präteritum ('konnte') + specific event in Perfekt ('vergessen habe')."
+        },
+        {
+          "german": "Im Studium hatte ich nicht viel Geld, aber wir haben oft zusammen gekocht und viel Spaß gehabt.",
+          "translation": "At university I did not have much money, but we often cooked together and had a lot of fun.",
+          "note": "Natural spoken rhythm mixing 'hatte' with Perfekt."
+        },
+        {
+          "german": "Ich dachte, ich muss heute ins Büro fahren, aber mein Team hat das Meeting online gemacht.",
+          "translation": "I thought I had to commute to the office today, but my team held the meeting online.",
+          "note": "Spoken 'ich dachte' paired with Perfekt 'hat ... gemacht'."
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "type": "practice",
+      "title": "6. Guided practice",
+      "exerciseIds": [
+        "ex-c5-mc-01",
+        "ex-c5-mc-02",
+        "ex-c5-mc-03",
+        "ex-c5-fill-01",
+        "ex-c5-fill-02",
+        "ex-c5-fill-03",
+        "ex-c5-order-01",
+        "ex-c5-order-02",
+        "ex-c5-correct-01",
+        "ex-c5-translate-01",
+        "ex-c5-translate-02"
+      ]
+    },
+    {
+      "id": "application",
+      "type": "application",
+      "title": "7. Build short stories about your earlier life",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Say five short mini-stories aloud about your childhood, university days, or an earlier job. Use Präteritum for states and modal verbs, and combine it with Perfekt when you mention a specific event."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Als Kind war ich ... und hatte ...",
+            "Während meines Studiums musste ich oft ..., aber ich konnte auch ...",
+            "Früher durfte ich nicht ..., aber ich wollte immer ...",
+            "In meiner Heimatstadt gab es ...",
+            "Letzte Woche wollte ich ..., aber dann habe ich ..."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "type": "speaking",
+      "title": "8. Speaking challenge",
+      "prompt": {
+        "title": "Wie war dein Leben früher?",
+        "scenario": "You are chatting with a German colleague or friend over coffee about what your life was like a few years ago—your university days, earlier routines, and things you could, wanted to, or had to do.",
+        "preparationSeconds": 60,
+        "speakingSeconds": 100,
+        "instructions": [
+          "Describe where you lived and what your daily life or university routine was like (use war, hatte, and es gab).",
+          "Talk about at least three things you could, had to, wanted to, or were not allowed to do (modal verbs in Präteritum).",
+          "Combine Präteritum with Perfekt by sharing one or two specific memories or milestones (e.g. moving, graduating, or starting a job).",
+          "Contrast at least one thing from the past with your life today (Früher ..., aber heute ...).",
+          "Speak naturally without reading full sentences from notes."
+        ],
+        "selfAssessment": [
+          "I used war and hatte naturally instead of awkward Perfekt forms.",
+          "I formed modal verbs in Präteritum correctly without umlauts (konnte, musste, durfte, mochte) and placed the infinitive at the end.",
+          "I combined Präteritum (states/modals) and Perfekt (completed actions) cleanly.",
+          "I contrasted my earlier life with my life today in complete sentences.",
+          "I spoke freely without reading a prepared paragraph."
+        ],
+        "chatGPTPrompt": "Act as my A2-B1 German conversation partner. Ask me 'Wie war dein Leben früher?' and guide a natural conversation about my childhood, university life, earlier routines, and past responsibilities. Speak German by default, ask one question at a time, and let me finish. Focus on using Präteritum naturally for sein, haben, modal verbs (konnte, musste, wollte, sollte, durfte, mochte) and common expressions like 'es gab' or 'ich dachte', while combining them smoothly with Perfekt for specific past events. After each answer, briefly correct important mistakes and suggest one natural alternative. At the end, list my top three patterns to practise."
+      }
+    },
+    {
+      "id": "review",
+      "type": "review",
+      "title": "9. Review and completion",
+      "checklist": [
+        "I understand when spoken German prefers Perfekt versus Präteritum.",
+        "I can conjugate sein (war) and haben (hatte) in Präteritum.",
+        "I can use all six modal verbs in Präteritum without umlauts and with an infinitive at the end.",
+        "I understand regular -te endings and recognise common irregular forms (gab, ging, kam, wusste, dachte).",
+        "I can combine Präteritum and Perfekt naturally in the same conversation.",
+        "I completed the 'Wie war dein Leben früher?' speaking challenge aloud."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-c5-mc-01",
+      "type": "multiple_choice",
+      "prompt": "Choose the most natural spoken German sentence.",
+      "options": [
+        { "id": "a", "text": "Gestern bin ich sehr müde gewesen und habe Kopfschmerzen gehabt." },
+        { "id": "b", "text": "Gestern war ich sehr müde und hatte Kopfschmerzen." },
+        { "id": "c", "text": "Gestern war ich sehr müde und hat Kopfschmerzen." }
+      ],
+      "correctOptionIds": ["b"],
+      "explanation": "In spoken German, 'sein' (war) and 'haben' (hatte) are normally used in Präteritum. Option a is grammatically possible but sounds unusually heavy in everyday speech."
+    },
+    {
+      "id": "ex-c5-mc-02",
+      "type": "multiple_choice",
+      "prompt": "Choose the grammatically correct modal-verb sentence in Präteritum.",
+      "options": [
+        { "id": "a", "text": "Letzte Woche müsste ich zwei Berichte schreiben." },
+        { "id": "b", "text": "Letzte Woche musste ich zwei Berichte geschrieben." },
+        { "id": "c", "text": "Letzte Woche musste ich zwei Berichte schreiben." }
+      ],
+      "correctOptionIds": ["c"],
+      "explanation": "'müssen' drops its umlaut in Präteritum ('musste') and keeps the main verb in the infinitive ('schreiben') at the end."
+    },
+    {
+      "id": "ex-c5-mc-03",
+      "type": "multiple_choice",
+      "prompt": "Choose the sentence that combines Präteritum and Perfekt naturally.",
+      "options": [
+        { "id": "a", "text": "Ich wollte eigentlich ins Kino gehen, aber ich habe zu lange gearbeitet." },
+        { "id": "b", "text": "Ich wollte eigentlich ins Kino gegangen, aber ich habe zu lange gearbeitet." },
+        { "id": "c", "text": "Ich will eigentlich ins Kino gehen, aber ich habe gestern zu lange gearbeitet." }
+      ],
+      "correctOptionIds": ["a"],
+      "explanation": "'wollte ... gehen' (modal Präteritum + infinitive) pairs naturally with 'habe ... gearbeitet' (Perfekt for the completed action)."
+    },
+    {
+      "id": "ex-c5-fill-01",
+      "type": "fill_blank",
+      "prompt": "Convert from Präsens to Präteritum: Heute kann ich nicht kommen. → Gestern ___ ich nicht kommen.",
+      "acceptedAnswers": ["konnte"],
+      "caseSensitive": false,
+      "explanation": "'können' drops its umlaut in Präteritum: ich konnte."
+    },
+    {
+      "id": "ex-c5-fill-02",
+      "type": "fill_blank",
+      "prompt": "Complete with the Präteritum of 'dürfen': Als Kind ___ ich unter der Woche nicht lange fernsehen.",
+      "acceptedAnswers": ["durfte"],
+      "caseSensitive": false,
+      "explanation": "'dürfen' drops its umlaut in Präteritum: ich durfte."
+    },
+    {
+      "id": "ex-c5-fill-03",
+      "type": "fill_blank",
+      "prompt": "Complete with the Präteritum of 'geben': In meiner Heimatstadt ___ es früher nur eine kleine Bibliothek.",
+      "acceptedAnswers": ["gab"],
+      "caseSensitive": false,
+      "explanation": "The irregular Präteritum of 'geben' is 'gab' ('es gab' = there was / there were)."
+    },
+    {
+      "id": "ex-c5-order-01",
+      "type": "sentence_order",
+      "prompt": "Arrange the elements into a natural sentence about the past.",
+      "tokens": [
+        { "id": "t1", "text": "Früher" },
+        { "id": "t2", "text": "wohnte" },
+        { "id": "t3", "text": "ich" },
+        { "id": "t4", "text": "in einer kleinen Wohnung." }
+      ],
+      "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+      "explanation": "Fronted time adverb 'Früher' takes position one, followed by the finite Präteritum verb 'wohnte' in position two and the subject 'ich'."
+    },
+    {
+      "id": "ex-c5-order-02",
+      "type": "sentence_order",
+      "prompt": "Arrange the elements into a modal-verb sentence in Präteritum.",
+      "tokens": [
+        { "id": "t1", "text": "Gestern" },
+        { "id": "t2", "text": "musste" },
+        { "id": "t3", "text": "ich" },
+        { "id": "t4", "text": "leider" },
+        { "id": "t5", "text": "länger arbeiten." }
+      ],
+      "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+      "explanation": "The finite modal verb 'musste' occupies position two after 'Gestern', and the infinitive 'arbeiten' stays at the end."
+    },
+    {
+      "id": "ex-c5-correct-01",
+      "type": "error_correction",
+      "prompt": "Correct the modal-verb Präteritum mistake in this sentence.",
+      "sourceSentence": "Ich könte gestern nicht zur Besprechung kommen.",
+      "acceptedCorrections": [
+        "Ich konnte gestern nicht zur Besprechung kommen."
+      ],
+      "modelCorrection": "Ich konnte gestern nicht zur Besprechung kommen.",
+      "explanation": "'können' drops its umlaut and keeps double 'n' in Präteritum: 'konnte'."
+    },
+    {
+      "id": "ex-c5-translate-01",
+      "type": "translation",
+      "prompt": "Translate into German: Yesterday I had to work longer, so I was very tired.",
+      "acceptedAnswers": [
+        "Gestern musste ich länger arbeiten, deshalb war ich sehr müde.",
+        "Gestern musste ich länger arbeiten, also war ich sehr müde.",
+        "Ich musste gestern länger arbeiten, deshalb war ich sehr müde.",
+        "Ich musste gestern länger arbeiten, also war ich sehr müde."
+      ],
+      "modelAnswer": "Gestern musste ich länger arbeiten, deshalb war ich sehr müde.",
+      "explanation": "Both 'musste ... arbeiten' (modal Präteritum) and 'war' (sein Präteritum) are the natural everyday forms here."
+    },
+    {
+      "id": "ex-c5-translate-02",
+      "type": "translation",
+      "prompt": "Translate into German: In the past I had more free time.",
+      "acceptedAnswers": [
+        "Früher hatte ich mehr Freizeit.",
+        "Ich hatte früher mehr Freizeit."
+      ],
+      "modelAnswer": "Früher hatte ich mehr Freizeit.",
+      "explanation": "'haben' in Präteritum is 'hatte'. Starting with 'Früher' places 'hatte' in position two before 'ich'."
+    }
+  ],
+  "completionChecklist": [
+    "I understand when spoken German prefers Perfekt versus Präteritum.",
+    "I can conjugate sein (war) and haben (hatte) in Präteritum.",
+    "I can use all six modal verbs in Präteritum without umlauts and with an infinitive at the end.",
+    "I understand regular -te endings and recognise common irregular forms (gab, ging, kam, wusste, dachte).",
+    "I can combine Präteritum and Perfekt naturally in the same conversation.",
+    "I completed the 'Wie war dein Leben früher?' speaking challenge aloud."
+  ]
+}
