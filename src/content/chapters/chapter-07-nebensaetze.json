@@ -1,0 +1,456 @@
+{
+  "schemaVersion": 1,
+  "id": "chapter-07",
+  "title": "Nebensätze",
+  "subtitle": "Reasons, conditions and reported thoughts",
+  "level": "B1",
+  "track": "grammar",
+  "durationMinutes": 40,
+  "learningObjectives": [
+    "Understand the difference between main clauses (Hauptsätze) and subordinate clauses (Nebensätze).",
+    "Apply the verb-final rule and mandatory comma placement in subordinate clauses.",
+    "Use eight essential conjunctions: weil, dass, wenn, obwohl, als, bevor, nachdem and während.",
+    "Distinguish wenn and als accurately when talking about time.",
+    "Build subordinate clauses with modal verbs and Perfekt.",
+    "Connect ideas smoothly into flowing B1 speech instead of short, disconnected sentences."
+  ],
+  "sections": [
+    {
+      "id": "concept-verb-final-comma",
+      "type": "concept",
+      "title": "1. Main clauses vs. subordinate clauses (Verb-final rule)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A main clause (Hauptsatz) can stand alone and places its conjugated verb in position two. A subordinate clause (Nebensatz) adds a reason, condition, contrast, time frame, or thought—it cannot stand alone, is always separated by a comma, and sends its conjugated verb to the very end."
+        },
+        {
+          "type": "paragraph",
+          "text": "You can also start a sentence with the subordinate clause. When you do, the entire subordinate clause occupies position one of the sentence, so the main clause starts immediately with its conjugated verb (Verb–Comma–Verb)."
+        },
+        {
+          "type": "table",
+          "headers": ["Order", "Pattern", "Example"],
+          "rows": [
+            ["Main + Subordinate", "Main clause, conjunction + ... + FINITE VERB.", "Ich lerne Deutsch, weil ich in Deutschland arbeite."],
+            ["Subordinate + Main", "Conjunction + ... + FINITE VERB, FINITE VERB + subject ...", "Weil ich in Deutschland arbeite, lerne ich Deutsch."]
+          ]
+        },
+        {
+          "type": "sentence",
+          "german": "Ich lerne jeden Tag Deutsch, weil ich im Beruf sicherer sprechen möchte.",
+          "translation": "I practise German every day because I want to speak more confidently at work.",
+          "note": "Comma before 'weil'; conjugated verb 'möchte' goes to the very end."
+        },
+        {
+          "type": "sentence",
+          "german": "Ich glaube, dass diese Lösung für das ganze Team besser ist.",
+          "translation": "I believe that this solution is better for the whole team.",
+          "note": "'dass' introduces a reported thought or opinion; 'ist' moves to the end."
+        },
+        {
+          "type": "sentence",
+          "german": "Wir machen eine kurze Pause, wenn wir diesen Abschnitt fertig haben.",
+          "translation": "We will take a short break when/if we have finished this section.",
+          "note": "'wenn' introduces a condition or future time point; 'haben' goes to the end."
+        },
+        {
+          "type": "sentence",
+          "german": "Weil die S-Bahn heute ausfällt, fahre ich mit dem Bus ins Büro.",
+          "translation": "Because the S-Bahn is cancelled today, I am taking the bus to the office.",
+          "note": "Subordinate clause first → Verb–Comma–Verb: '... ausfällt, fahre ich ...'."
+        },
+        {
+          "type": "sentence",
+          "german": "Obwohl das Projekt sehr komplex ist, liegen wir gut im Zeitplan.",
+          "translation": "Although the project is very complex, we are right on schedule.",
+          "note": "Notice 'ist, liegen wir' at the clause boundary."
+        },
+        {
+          "type": "sentence",
+          "german": "Wenn ich mehr Zeit habe, besuche ich meine Freunde in Köln.",
+          "translation": "When/if I have more time, I will visit my friends in Cologne.",
+          "note": "Subordinate clause occupies position one, so 'besuche' comes immediately after the comma."
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "title": "Common mistake",
+          "text": "Incorrect: Ich bleibe zu Hause, weil ich habe keine Zeit. / Obwohl es regnet, ich gehe spazieren. Correct: Ich bleibe zu Hause, weil ich keine Zeit habe. / Obwohl es regnet, gehe ich spazieren. Never forget the comma, and remember Verb–Comma–Verb when the subordinate clause comes first."
+        }
+      ]
+    },
+    {
+      "id": "concept-conjunctions",
+      "type": "concept",
+      "title": "2. Eight essential conjunctions and wenn vs. als",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "These eight subordinating conjunctions cover most real-world B1 communication: explaining reasons, expressing opinions, showing contrast, and organizing events in time."
+        },
+        {
+          "type": "table",
+          "headers": ["Conjunction", "Meaning", "Use case"],
+          "rows": [
+            ["weil", "because", "Give a reason"],
+            ["dass", "that", "Express an opinion, fact or reported thought"],
+            ["wenn", "if / when / whenever", "Conditions, future events, or repeated past events"],
+            ["als", "when (once in the past)", "One single completed event or period in the past"],
+            ["obwohl", "although / even though", "Express contrast or an unexpected result"],
+            ["bevor", "before", "Action that happens later"],
+            ["nachdem", "after", "Action that happened earlier"],
+            ["während", "while / whereas", "Two simultaneous actions (or contrast)"]
+          ]
+        },
+        {
+          "type": "sentence",
+          "german": "Als ich 2023 nach Deutschland kam, sprach ich nur wenig Deutsch.",
+          "translation": "When I came to Germany in 2023, I spoke only a little German.",
+          "note": "One single past event → must use 'als', never 'wenn'."
+        },
+        {
+          "type": "sentence",
+          "german": "Immer wenn ich nach München fahre, treffe ich meine alten Kommilitonen.",
+          "translation": "Whenever I travel to Munich, I meet my old university classmates.",
+          "note": "Repeated event (even in the past!) → use 'wenn'."
+        },
+        {
+          "type": "sentence",
+          "german": "Bevor wir die Präsentation abschicken, prüfen wir alle Zahlen noch einmal.",
+          "translation": "Before we send off the presentation, we will check all the numbers once more.",
+          "note": "Notice separable verb 'abschicken' stays together at the end of a subordinate clause."
+        },
+        {
+          "type": "sentence",
+          "german": "Nachdem ich mein Studium abgeschlossen hatte, habe ich meine erste Stelle angefangen.",
+          "translation": "After I had finished my degree, I started my first job.",
+          "note": "'nachdem' shows an earlier completed step before the main clause."
+        },
+        {
+          "type": "sentence",
+          "german": "Während ich mit der U-Bahn zur Arbeit fahre, höre ich oft deutsche Podcasts.",
+          "translation": "While I commute to work by underground, I often listen to German podcasts.",
+          "note": "Two actions happening at the same time."
+        },
+        {
+          "type": "sentence",
+          "german": "Ich bin sicher, dass wir das Problem schnell lösen, obwohl der Zeitplan eng ist.",
+          "translation": "I am sure that we will solve the problem quickly, although the schedule is tight.",
+          "note": "Combining 'dass' and 'obwohl' naturally in one B1 workplace sentence."
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "title": "wenn vs. als — the #1 B1 time trap",
+          "text": "Incorrect: Wenn ich ein Kind war, wohnte ich in Indien. Correct: Als ich ein Kind war, wohnte ich in Indien. Use 'als' for one single past event or life phase (childhood, moving to a city, a specific trip). Use 'wenn' for present, future, conditions, or repeated 'whenever' events."
+        }
+      ]
+    },
+    {
+      "id": "concept-modals-perfekt-nebensatz",
+      "type": "concept",
+      "title": "3. Subordinate clauses with modal verbs and Perfekt",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "When a subordinate clause contains two verbs—such as a modal verb + infinitive, or Perfekt (haben/sein + past participle)—the conjugated verb moves to the very last position, right after the infinitive or participle."
+        },
+        {
+          "type": "table",
+          "headers": ["Main clause", "Inside a subordinate clause"],
+          "rows": [
+            ["Ich muss morgen früh aufstehen.", "..., weil ich morgen früh aufstehen muss."],
+            ["Ich habe gestern lange gearbeitet.", "..., weil ich gestern lange gearbeitet habe."],
+            ["Er ist zu spät gekommen.", "..., obwohl er zu spät gekommen ist."],
+            ["Wir können das Problem lösen.", "..., dass wir das Problem lösen können."]
+          ]
+        },
+        {
+          "type": "sentence",
+          "german": "Ich gehe heute früher ins Bett, weil ich morgen um sechs Uhr aufstehen muss.",
+          "translation": "I am going to bed earlier today because I have to get up at six tomorrow.",
+          "note": "Infinitive 'aufstehen' + conjugated modal 'muss' at the very end."
+        },
+        {
+          "type": "sentence",
+          "german": "Ich finde es gut, dass ich im Büro viel Deutsch sprechen kann.",
+          "translation": "I think it is great that I can speak a lot of German at the office.",
+          "note": "Infinitive 'sprechen' + conjugated modal 'kann' at the end."
+        },
+        {
+          "type": "sentence",
+          "german": "Obwohl ich gestern wenig geschlafen habe, war das Meeting sehr produktiv.",
+          "translation": "Although I slept little yesterday, the meeting was very productive.",
+          "note": "Participle 'geschlafen' + conjugated auxiliary 'habe' at the end of the 'obwohl' clause."
+        },
+        {
+          "type": "sentence",
+          "german": "Sie hat sich gefreut, weil alle Kollegen pünktlich gekommen sind.",
+          "translation": "She was happy because all the colleagues arrived on time.",
+          "note": "Participle 'gekommen' + conjugated auxiliary 'sind' at the end."
+        },
+        {
+          "type": "sentence",
+          "german": "Wenn ich das Projekt bis Freitag abschließen will, muss ich heute fokussiert bleiben.",
+          "translation": "If I want to finish the project by Friday, I have to stay focused today.",
+          "note": "Modal verb at the end of the 'wenn' clause, followed immediately by 'muss' in the main clause."
+        },
+        {
+          "type": "sentence",
+          "german": "Bevor ich nach Deutschland gezogen bin, habe ich nur wenige Monate Deutsch gelernt.",
+          "translation": "Before I moved to Germany, I had only studied German for a few months.",
+          "note": "Perfekt inside a 'bevor' clause: 'gezogen bin' right before the comma."
+        }
+      ]
+    },
+    {
+      "id": "examples-connected-speech",
+      "type": "examples",
+      "title": "4. Connected B1 speech in real situations",
+      "examples": [
+        {
+          "german": "Ich glaube, dass regelmäßiges Sprechen wichtiger ist als perfekte Grammatik.",
+          "translation": "I believe that speaking regularly is more important than perfect grammar.",
+          "note": "Expressing an opinion clearly with 'dass'."
+        },
+        {
+          "german": "Obwohl der Anfang in einem neuen Land nicht leicht war, fühle ich mich jetzt hier sehr wohl.",
+          "translation": "Although starting in a new country was not easy, I feel very comfortable here now.",
+          "note": "Balancing contrast and reflection with 'obwohl'."
+        },
+        {
+          "german": "Weil es gestern ein technisches Problem gab, mussten wir den Termin auf heute verschieben.",
+          "translation": "Because there was a technical problem yesterday, we had to move the meeting to today.",
+          "note": "Workplace problem-and-solution sentence using 'weil' + Verb–Comma–Verb."
+        },
+        {
+          "german": "Als ich mein Studium abgeschlossen habe, wollte ich sofort praktische Erfahrung in der Industrie sammeln.",
+          "translation": "When I finished my degree, I immediately wanted to gain practical experience in industry.",
+          "note": "Single past milestone with 'als' + 'wollte'."
+        },
+        {
+          "german": "Nachdem wir alle Optionen diskutiert haben, entscheiden wir uns für den realistischsten Plan.",
+          "translation": "After we have discussed all options, we will decide on the most realistic plan.",
+          "note": "Sequencing workplace decisions with 'nachdem'."
+        },
+        {
+          "german": "Wenn ich bald noch flüssiger Deutsch spreche, kann ich im Team noch mehr Verantwortung übernehmen.",
+          "translation": "When/if I speak German even more fluently soon, I can take on even more responsibility in the team.",
+          "note": "Connecting a future goal to a condition with 'wenn'."
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "type": "practice",
+      "title": "5. Guided practice",
+      "exerciseIds": [
+        "ex-c7-mc-01",
+        "ex-c7-mc-02",
+        "ex-c7-mc-03",
+        "ex-c7-fill-01",
+        "ex-c7-fill-02",
+        "ex-c7-fill-03",
+        "ex-c7-order-01",
+        "ex-c7-order-02",
+        "ex-c7-correct-01",
+        "ex-c7-translate-01",
+        "ex-c7-translate-02"
+      ]
+    },
+    {
+      "id": "application",
+      "type": "application",
+      "title": "6. Connect your thoughts into a short B1 paragraph",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Instead of speaking in disconnected short sentences, link your ideas aloud into one smooth 4–5 sentence mini-story about your German learning and plans. Use at least four different conjunctions from this chapter."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Ich lerne Deutsch, weil ...",
+            "Als ich angefangen habe, ..., obwohl ...",
+            "Ich merke, dass ..., wenn ich regelmäßig übe.",
+            "Während ich arbeite / studiere, ...",
+            "Wenn ich mein Ziel erreiche, möchte ich ..."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "type": "speaking",
+      "title": "7. Speaking challenge",
+      "prompt": {
+        "title": "Warum lernst du Deutsch und wie sieht deine Zukunft aus?",
+        "scenario": "A German colleague or mentor asks why you are learning German, how your journey has been so far, and what your plans for the next couple of years look like.",
+        "preparationSeconds": 60,
+        "speakingSeconds": 120,
+        "instructions": [
+          "Explain your main motivation for learning German using 'weil' and 'dass'.",
+          "Mention one challenge you have faced and how you handle it using 'obwohl'.",
+          "Share one specific past moment when you started learning or arrived in Germany using 'als'.",
+          "Describe your future plans and conditions using 'wenn', 'bevor' or 'nachdem'.",
+          "Include at least one subordinate clause with a modal verb or Perfekt (verb at the very end) and speak freely without reading a script."
+        ],
+        "selfAssessment": [
+          "I sent the conjugated verb to the very end of each subordinate clause.",
+          "When starting with a subordinate clause, I put the main-clause verb immediately after it (Verb–Comma–Verb).",
+          "I chose 'als' for single past events and 'wenn' for conditions, future plans or repeated events.",
+          "I placed the conjugated modal or auxiliary verb at the very end (e.g. '... lernen muss', '... gemacht habe').",
+          "My speech sounded connected rather than a list of short, choppy sentences."
+        ],
+        "chatGPTPrompt": "Act as my B1 German conversation partner. Ask me 'Warum lernst du Deutsch und wie sieht deine Zukunft aus?' and follow up with natural questions about my opinions, work/study experiences, challenges and plans. Speak German by default, ask one question at a time, and encourage me to explain my answers using subordinate clauses with weil, dass, obwohl, wenn, als, bevor, nachdem and während. After each answer, briefly correct any verb-final or comma/clause-order mistakes (including modal verbs or Perfekt in Nebensätzen) and suggest one smoother B1 phrasing. At the end, list my top three patterns to improve."
+      }
+    },
+    {
+      "id": "review",
+      "type": "review",
+      "title": "8. Review and completion",
+      "checklist": [
+        "I know the difference between a main clause (V2) and a subordinate clause (verb-final + comma).",
+        "I can apply the Verb–Comma–Verb rule when starting a sentence with a subordinate clause.",
+        "I can use weil, dass, wenn, obwohl, als, bevor, nachdem and während accurately.",
+        "I know when to choose als (single past event) versus wenn (condition, future, or repeated event).",
+        "I can build subordinate clauses containing modal verbs or Perfekt.",
+        "I completed the 'Warum lernst du Deutsch und wie sieht deine Zukunft aus?' speaking challenge aloud."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-c7-mc-01",
+      "type": "multiple_choice",
+      "prompt": "Identify the sentence with a grammatically correct subordinate clause.",
+      "options": [
+        { "id": "a", "text": "Ich lerne Deutsch, weil ich möchte im Beruf sicherer sprechen." },
+        { "id": "b", "text": "Ich lerne Deutsch, weil ich im Beruf sicherer sprechen möchte." },
+        { "id": "c", "text": "Ich lerne Deutsch weil, ich im Beruf sicherer möchte sprechen." }
+      ],
+      "correctOptionIds": ["b"],
+      "explanation": "A comma comes before 'weil', and the conjugated modal verb 'möchte' must go to the very end, after the infinitive 'sprechen'."
+    },
+    {
+      "id": "ex-c7-mc-02",
+      "type": "multiple_choice",
+      "prompt": "Choose the correct sentence when the subordinate clause comes first.",
+      "options": [
+        { "id": "a", "text": "Obwohl ich müde bin, ich gehe heute zum Sport." },
+        { "id": "b", "text": "Obwohl ich bin müde, gehe ich heute zum Sport." },
+        { "id": "c", "text": "Obwohl ich müde bin, gehe ich heute zum Sport." }
+      ],
+      "correctOptionIds": ["c"],
+      "explanation": "In the 'obwohl' clause, 'bin' goes to the end. Because the whole subordinate clause occupies position one, the main clause starts immediately with 'gehe' (Verb–Comma–Verb)."
+    },
+    {
+      "id": "ex-c7-mc-03",
+      "type": "multiple_choice",
+      "prompt": "Choose the correct conjunction for a single past milestone.",
+      "options": [
+        { "id": "a", "text": "Wenn ich 2022 mein Studium begann, wohnte ich in einer WG." },
+        { "id": "b", "text": "Als ich 2022 mein Studium begann, wohnte ich in einer WG." },
+        { "id": "c", "text": "Während ich 2022 mein Studium begann, wohnte ich in einer WG." }
+      ],
+      "correctOptionIds": ["b"],
+      "explanation": "Starting university in 2022 is a single completed past event, so German requires 'als' rather than 'wenn'."
+    },
+    {
+      "id": "ex-c7-fill-01",
+      "type": "fill_blank",
+      "prompt": "Choose the right conjunction (although): Ich gehe spazieren, ___ es leicht regnet.",
+      "acceptedAnswers": ["obwohl"],
+      "caseSensitive": false,
+      "explanation": "'obwohl' expresses contrast ('although / even though') and sends 'regnet' to the end."
+    },
+    {
+      "id": "ex-c7-fill-02",
+      "type": "fill_blank",
+      "prompt": "Choose Wenn or Als: ___ ich letztes Jahr in Hamburg war, habe ich meine alten Kollegen besucht.",
+      "acceptedAnswers": ["Als"],
+      "caseSensitive": false,
+      "explanation": "A single specific trip in the past takes 'Als'."
+    },
+    {
+      "id": "ex-c7-fill-03",
+      "type": "fill_blank",
+      "prompt": "Move the conjugated verb ('müssen', ich-form) to the correct position: Ich bleibe heute zu Hause, weil ich für die Prüfung lernen ___.",
+      "acceptedAnswers": ["muss"],
+      "caseSensitive": false,
+      "explanation": "In a subordinate clause with a modal verb, the conjugated modal ('muss') goes to the very end after the infinitive ('lernen')."
+    },
+    {
+      "id": "ex-c7-order-01",
+      "type": "sentence_order",
+      "prompt": "Combine the elements into a complex sentence with 'dass'.",
+      "tokens": [
+        { "id": "t1", "text": "Ich" },
+        { "id": "t2", "text": "glaube," },
+        { "id": "t3", "text": "dass" },
+        { "id": "t4", "text": "wir" },
+        { "id": "t5", "text": "eine gute Lösung" },
+        { "id": "t6", "text": "finden." }
+      ],
+      "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+      "explanation": "Main clause 'Ich glaube,' is followed by the 'dass' subordinate clause with the conjugated verb 'finden' at the very end."
+    },
+    {
+      "id": "ex-c7-order-02",
+      "type": "sentence_order",
+      "prompt": "Arrange the clauses using the Verb–Comma–Verb pattern.",
+      "tokens": [
+        { "id": "t1", "text": "Weil" },
+        { "id": "t2", "text": "ich morgen früh" },
+        { "id": "t3", "text": "aufstehen muss," },
+        { "id": "t4", "text": "gehe" },
+        { "id": "t5", "text": "ich heute früher ins Bett." }
+      ],
+      "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+      "explanation": "The 'weil' clause ends with 'aufstehen muss,' and the main clause begins immediately with the conjugated verb 'gehe'."
+    },
+    {
+      "id": "ex-c7-correct-01",
+      "type": "error_correction",
+      "prompt": "Correct the word order in the subordinate clause.",
+      "sourceSentence": "Ich komme heute später, weil die S-Bahn hat Verspätung.",
+      "acceptedCorrections": [
+        "Ich komme heute später, weil die S-Bahn Verspätung hat."
+      ],
+      "modelCorrection": "Ich komme heute später, weil die S-Bahn Verspätung hat.",
+      "explanation": "After 'weil', the conjugated verb 'hat' must move to the very end of the subordinate clause."
+    },
+    {
+      "id": "ex-c7-translate-01",
+      "type": "translation",
+      "prompt": "Translate into German: I am learning German because I want to work in Germany.",
+      "acceptedAnswers": [
+        "Ich lerne Deutsch, weil ich in Deutschland arbeiten möchte.",
+        "Ich lerne Deutsch, weil ich in Deutschland arbeiten will."
+      ],
+      "modelAnswer": "Ich lerne Deutsch, weil ich in Deutschland arbeiten möchte.",
+      "explanation": "Use a comma before 'weil' and place the conjugated modal verb ('möchte' or 'will') at the very end after 'arbeiten'."
+    },
+    {
+      "id": "ex-c7-translate-02",
+      "type": "translation",
+      "prompt": "Translate into German: Although I had little time, I finished the task.",
+      "acceptedAnswers": [
+        "Obwohl ich wenig Zeit hatte, habe ich die Aufgabe beendet.",
+        "Obwohl ich wenig Zeit hatte, habe ich die Aufgabe fertiggestellt.",
+        "Obwohl ich wenig Zeit hatte, habe ich die Aufgabe erledigt."
+      ],
+      "modelAnswer": "Obwohl ich wenig Zeit hatte, habe ich die Aufgabe erledigt.",
+      "explanation": "'Obwohl' sends 'hatte' to the end of the first clause, followed immediately by the comma and main-clause auxiliary 'habe' (Verb–Comma–Verb)."
+    }
+  ],
+  "completionChecklist": [
+    "I know the difference between a main clause (V2) and a subordinate clause (verb-final + comma).",
+    "I can apply the Verb–Comma–Verb rule when starting a sentence with a subordinate clause.",
+    "I can use weil, dass, wenn, obwohl, als, bevor, nachdem and während accurately.",
+    "I know when to choose als (single past event) versus wenn (condition, future, or repeated event).",
+    "I can build subordinate clauses containing modal verbs or Perfekt.",
+    "I completed the 'Warum lernst du Deutsch und wie sieht deine Zukunft aus?' speaking challenge aloud."
+  ]
+}

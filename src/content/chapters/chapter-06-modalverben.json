@@ -1,0 +1,454 @@
+{
+  "schemaVersion": 1,
+  "id": "chapter-06",
+  "title": "Modalverben",
+  "subtitle": "Ability, obligation, permission and intention",
+  "level": "A2-B1",
+  "track": "grammar",
+  "durationMinutes": 40,
+  "learningObjectives": [
+    "Understand the purpose of the six main German modal verbs: können, müssen, wollen, sollen, dürfen and mögen.",
+    "Conjugate all six modal verbs accurately in Präsens.",
+    "Build statements, questions and negative sentences with the infinitive at the end.",
+    "Distinguish müssen vs. sollen, können vs. dürfen, nicht müssen vs. nicht dürfen, and wollen vs. möchten.",
+    "Use key modal verbs in Präteritum (konnte, musste, wollte, sollte) in everyday explanations.",
+    "Discuss daily responsibilities, permissions, plans and preferences in everyday and workplace conversations."
+  ],
+  "sections": [
+    {
+      "id": "concept-six-modals-conjugation",
+      "type": "concept",
+      "title": "1. The six modal verbs and Präsens conjugation",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Modal verbs express your attitude toward an action—whether you can, must, want to, are supposed to, are allowed to, or like to do something. Because they appear in almost every real conversation, mastering their forms makes your spoken German immediately more flexible."
+        },
+        {
+          "type": "paragraph",
+          "text": "In Präsens, notice two reliable patterns: (1) the ich and er/sie/es forms are always identical and take no -e or -t ending; (2) five of the six verbs change their stem vowel in the singular, while wir/ihr/sie/Sie keep the regular infinitive vowel."
+        },
+        {
+          "type": "table",
+          "headers": ["Modal verb", "Meaning", "ich / er / sie / es", "du", "wir / sie / Sie"],
+          "rows": [
+            ["können", "can / be able to", "kann", "kannst", "können"],
+            ["müssen", "must / have to", "muss", "musst", "müssen"],
+            ["wollen", "want to / intend to", "will", "willst", "wollen"],
+            ["sollen", "be supposed to / should", "soll", "sollst", "sollen"],
+            ["dürfen", "may / be allowed to", "darf", "darfst", "dürfen"],
+            ["mögen (möchte)", "like (would like)", "mag (möchte)", "magst (möchtest)", "mögen (möchten)"]
+          ]
+        },
+        {
+          "type": "sentence",
+          "german": "Ich kann dir morgen bei der Präsentation helfen.",
+          "translation": "I can help you with the presentation tomorrow.",
+          "note": "'kann' in position two; infinitive 'helfen' at the end."
+        },
+        {
+          "type": "sentence",
+          "german": "Er muss heute bis 18 Uhr im Büro bleiben.",
+          "translation": "He has to stay in the office until 6 p.m. today.",
+          "note": "'er muss' has no -t ending."
+        },
+        {
+          "type": "sentence",
+          "german": "Wir wollen am Samstag zusammen kochen.",
+          "translation": "We want to cook together on Saturday.",
+          "note": "Plural 'wir wollen' keeps the infinitive vowel."
+        },
+        {
+          "type": "sentence",
+          "german": "Du sollst die Unterlagen bis Freitag an Frau Weber schicken.",
+          "translation": "You are supposed to send the documents to Ms Weber by Friday.",
+          "note": "'sollen' keeps the same vowel in singular and plural."
+        },
+        {
+          "type": "sentence",
+          "german": "Darf ich hier mein Fahrrad abstellen?",
+          "translation": "May I park my bicycle here?",
+          "note": "Polite permission question using 'dürfen' (ich darf)."
+        },
+        {
+          "type": "sentence",
+          "german": "Ich mag ruhige Cafés, und heute Nachmittag möchte ich dort lernen.",
+          "translation": "I like quiet cafés, and this afternoon I would like to study there.",
+          "note": "'mögen' is often used directly with nouns; 'möchte' is used with an infinitive for polite wishes."
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "title": "Common mistake",
+          "text": "Incorrect: Er kannt Deutsch sprechen. / Sie musst arbeiten. Correct: Er kann Deutsch sprechen. / Sie muss arbeiten. Never add -t to the er/sie/es form of a modal verb in Präsens."
+        }
+      ]
+    },
+    {
+      "id": "concept-key-distinctions",
+      "type": "concept",
+      "title": "2. Key distinctions: müssen/sollen, können/dürfen, wollen/möchten",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Several modal pairs look similar when translated into English, but choosing the right one changes the tone and meaning in German."
+        },
+        {
+          "type": "table",
+          "headers": ["Pair", "Core difference", "Contrastive example"],
+          "rows": [
+            ["müssen vs. sollen", "müssen = necessity; sollen = instruction, duty from someone else, or advice", "Ich muss heute tanken. vs. Ich soll den Chef zurückrufen."],
+            ["können vs. dürfen", "können = ability/possibility; dürfen = permission/rules", "Ich kann gut Auto fahren. vs. Hier darf man nicht parken."],
+            ["nicht müssen vs. nicht dürfen", "nicht müssen = don't have to; nicht dürfen = must not (forbidden)", "Du musst nicht kommen. vs. Du darfst hier nicht rauchen."],
+            ["wollen vs. möchten", "wollen = clear intention/plan; möchten = polite wish or request", "Ich will bald umziehen. vs. Ich möchte bitte einen Kaffee."]
+          ]
+        },
+        {
+          "type": "sentence",
+          "german": "Ich muss den Bericht heute fertigmachen, weil morgen die Deadline ist.",
+          "translation": "I have to finish the report today because the deadline is tomorrow.",
+          "note": "'müssen' expresses an objective necessity."
+        },
+        {
+          "type": "sentence",
+          "german": "Mein Teamleiter hat gesagt, ich soll die Zahlen noch einmal prüfen.",
+          "translation": "My team lead said I am supposed to check the numbers once more.",
+          "note": "'sollen' passes on someone else's instruction or expectation."
+        },
+        {
+          "type": "sentence",
+          "german": "Du musst heute keinen Anzug tragen; wir arbeiten locker im Büro.",
+          "translation": "You do not have to wear a suit today; we dress casually at the office.",
+          "note": "'nicht/kein müssen' means there is no obligation—NOT that it is forbidden."
+        },
+        {
+          "type": "sentence",
+          "german": "Im Labor darf man weder essen noch trinken.",
+          "translation": "In the lab you are not allowed to eat or drink.",
+          "note": "'nicht dürfen' expresses a rule or prohibition ('must not')."
+        },
+        {
+          "type": "sentence",
+          "german": "Nächstes Jahr will ich meine B1-Prüfung bestehen.",
+          "translation": "Next year I intend to pass my B1 exam.",
+          "note": "'wollen' is natural for personal goals and firm plans."
+        },
+        {
+          "type": "sentence",
+          "german": "Entschuldigung, ich möchte gern einen Termin für nächste Woche vereinbaren.",
+          "translation": "Excuse me, I would like to schedule an appointment for next week.",
+          "note": "Use 'möchte' instead of 'will' when making polite requests to strangers or colleagues."
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "title": "Watch out for 'must not'",
+          "text": "English 'You must not park here' translates as 'Du darfst hier nicht parken'—NOT 'Du musst hier nicht parken' (which means 'You don't have to park here')."
+        }
+      ]
+    },
+    {
+      "id": "concept-structure-past",
+      "type": "concept",
+      "title": "3. Questions, negation and Präteritum in daily speech",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Just like in Chapter 01, the conjugated modal verb takes position two in statements and W-questions, or position one in yes/no questions, while the infinitive stays at the end. For past situations, spoken German normally uses the Präteritum forms from Chapter 05: konnte, musste, wollte and sollte."
+        },
+        {
+          "type": "sentence",
+          "german": "Wann musst du deine Masterarbeit abgeben?",
+          "translation": "When do you have to submit your master's thesis?",
+          "note": "W-question: question word + modal verb + subject + ... + infinitive."
+        },
+        {
+          "type": "sentence",
+          "german": "Kannst du mir die Datei bitte bis Mittag schicken?",
+          "translation": "Can you please send me the file by noon?",
+          "note": "Yes/no question starts with 'Kannst', infinitive 'schicken' at the end."
+        },
+        {
+          "type": "sentence",
+          "german": "Ich kann heute Abend leider nicht mitkommen.",
+          "translation": "Unfortunately I cannot come along tonight.",
+          "note": "'nicht' comes right before the infinitive 'mitkommen'."
+        },
+        {
+          "type": "sentence",
+          "german": "Gestern musste ich noch zwei Kundenanfragen beantworten.",
+          "translation": "Yesterday I still had to answer two customer inquiries.",
+          "note": "Spoken past obligation with 'musste' + infinitive."
+        },
+        {
+          "type": "sentence",
+          "german": "Ich wollte dich eigentlich anrufen, aber ich konnte dich nicht erreichen.",
+          "translation": "I actually wanted to call you, but I could not reach you.",
+          "note": "Natural everyday explanation using 'wollte' and 'konnte'."
+        },
+        {
+          "type": "sentence",
+          "german": "Eigentlich sollte das Update schon gestern online gehen.",
+          "translation": "Actually the update was supposed to go live yesterday.",
+          "note": "'sollte' expresses a past plan or expectation."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "title": "Softening requests with könnten",
+          "text": "In shops and offices, 'Könnten Sie mir bitte helfen?' (Could you please help me?) is even more polite than 'Können Sie mir helfen?' and is easy to use as a fixed phrase."
+        }
+      ]
+    },
+    {
+      "id": "examples-everyday-work",
+      "type": "examples",
+      "title": "4. Everyday, university and workplace examples",
+      "examples": [
+        {
+          "german": "Entschuldigung, könnten Sie mir kurz erklären, wie dieses Formular funktioniert?",
+          "translation": "Excuse me, could you briefly explain to me how this form works?",
+          "note": "Polite request for help."
+        },
+        {
+          "german": "In meinem Job muss ich regelmäßig Daten analysieren und im Team präsentieren.",
+          "translation": "In my job I regularly have to analyse data and present in the team.",
+          "note": "Explaining workplace responsibilities."
+        },
+        {
+          "german": "Wollen wir am Freitagabend nach der Arbeit zusammen essen gehen?",
+          "translation": "Shall we / Do we want to go out for dinner together on Friday evening after work?",
+          "note": "'Wollen wir ...?' is the standard idiomatic way to suggest plans with friends."
+        },
+        {
+          "german": "Darf ich am Donnerstag von zu Hause arbeiten?",
+          "translation": "May I work from home on Thursday?",
+          "note": "Asking permission at work."
+        },
+        {
+          "german": "Ich möchte meine Deutschkenntnisse verbessern, aber ich muss auch genug Zeit für mein Studium finden.",
+          "translation": "I would like to improve my German skills, but I also have to find enough time for my studies.",
+          "note": "Combining personal goals ('möchte') with obligations ('muss')."
+        },
+        {
+          "german": "Nach dem Abschluss will ich zuerst Berufserfahrung in Deutschland sammeln.",
+          "translation": "After graduation I want to gain work experience in Germany first.",
+          "note": "Discussing career plans with 'wollen'."
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "type": "practice",
+      "title": "5. Guided practice",
+      "exerciseIds": [
+        "ex-c6-mc-01",
+        "ex-c6-mc-02",
+        "ex-c6-mc-03",
+        "ex-c6-fill-01",
+        "ex-c6-fill-02",
+        "ex-c6-fill-03",
+        "ex-c6-order-01",
+        "ex-c6-order-02",
+        "ex-c6-correct-01",
+        "ex-c6-translate-01",
+        "ex-c6-translate-02"
+      ]
+    },
+    {
+      "id": "application",
+      "type": "application",
+      "title": "6. Talk about your tasks, rules and wishes",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Complete these prompts aloud with your real tasks and plans for today and this week. Notice the shift in meaning between muss, soll, darf, kann and möchte."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Heute muss ich unbedingt ..., aber ich muss nicht ...",
+            "Bei der Arbeit / Im Studium soll ich diese Woche ...",
+            "Am Abend möchte ich gern ...",
+            "Am Wochenende will ich ..., wenn ich Zeit habe.",
+            "Gestern konnte ich nicht ..., deshalb musste ich ..."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "type": "speaking",
+      "title": "7. Speaking challenge",
+      "prompt": {
+        "title": "Was musst du heute machen und was möchtest du machen?",
+        "scenario": "You are taking a short coffee break with a colleague. You talk about what you have to finish today, what you are supposed to prepare for the week, what you are not allowed to forget, and what you would actually like to do after work.",
+        "preparationSeconds": 60,
+        "speakingSeconds": 90,
+        "instructions": [
+          "Describe at least two things you have to do today (müssen) and one thing you do NOT have to do (nicht/kein müssen).",
+          "Mention one task someone asked you to handle (sollen).",
+          "Share two things you would like to do after work or at the weekend (möchten / wollen).",
+          "Include one brief past explanation using konnte, musste, wollte or sollte.",
+          "Ask your colleague a question about their plans or offer to help using können."
+        ],
+        "selfAssessment": [
+          "I conjugated modal verbs accurately in Präsens without adding -t to er/sie/es forms.",
+          "I placed every infinitive cleanly at the end of the clause.",
+          "I distinguished müssen/sollen, nicht müssen/nicht dürfen, and wollen/möchten appropriately.",
+          "I used at least one past modal verb (konnte, musste, wollte or sollte) naturally.",
+          "I spoke freely without reading full sentences from notes."
+        ],
+        "chatGPTPrompt": "Act as my German colleague during a casual coffee break at work (A2-B1 level). Start by asking me 'Was musst du heute machen und was möchtest du nach der Arbeit machen?' and have a natural back-and-forth conversation about our tasks, deadlines, permissions and evening/weekend plans. Speak German by default, ask one question at a time, and let me answer. Pay special attention to modal verb conjugation, infinitive-at-the-end word order, müssen vs. sollen, können vs. dürfen, nicht müssen vs. nicht dürfen, and past modals (konnte, musste, wollte, sollte). After each reply, briefly correct any important errors and suggest one natural alternative. At the end, summarise my top three areas to practise."
+      }
+    },
+    {
+      "id": "review",
+      "type": "review",
+      "title": "8. Review and completion",
+      "checklist": [
+        "I can conjugate können, müssen, wollen, sollen, dürfen and mögen in Präsens.",
+        "I keep the modal verb in position two (or position one in yes/no questions) and send the infinitive to the end.",
+        "I understand the difference between müssen and sollen, and between können and dürfen.",
+        "I know that 'must not' is nicht dürfen (not nicht müssen).",
+        "I can use konnte, musste, wollte and sollte to explain past obligations and plans.",
+        "I completed the 'Was musst du heute machen und was möchtest du machen?' speaking challenge aloud."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-c6-mc-01",
+      "type": "multiple_choice",
+      "prompt": "You want to tell a new colleague: 'You don't have to wear a suit today.' Choose the correct German sentence.",
+      "options": [
+        { "id": "a", "text": "Du darfst heute keinen Anzug tragen." },
+        { "id": "b", "text": "Du musst heute keinen Anzug tragen." },
+        { "id": "c", "text": "Du sollst heute keinen Anzug tragen." }
+      ],
+      "correctOptionIds": ["b"],
+      "explanation": "'nicht/kein müssen' expresses lack of obligation ('don't have to'). 'nicht/kein dürfen' means it is forbidden ('must not')."
+    },
+    {
+      "id": "ex-c6-mc-02",
+      "type": "multiple_choice",
+      "prompt": "Your manager asked you to update a presentation by Friday. Choose the most accurate sentence.",
+      "options": [
+        { "id": "a", "text": "Ich soll die Präsentation bis Freitag aktualisieren." },
+        { "id": "b", "text": "Ich darf die Präsentation bis Freitag aktualisieren." },
+        { "id": "c", "text": "Ich mag die Präsentation bis Freitag aktualisieren." }
+      ],
+      "correctOptionIds": ["a"],
+      "explanation": "'sollen' is used when someone else gives you a task, instruction or expectation."
+    },
+    {
+      "id": "ex-c6-mc-03",
+      "type": "multiple_choice",
+      "prompt": "Choose the most polite way to ask for an appointment at a doctor's office.",
+      "options": [
+        { "id": "a", "text": "Ich will einen Termin für morgen." },
+        { "id": "b", "text": "Ich möchte gern einen Termin für morgen vereinbaren." },
+        { "id": "c", "text": "Ich muss einen Termin für morgen vereinbaren." }
+      ],
+      "correctOptionIds": ["b"],
+      "explanation": "'möchte (gern)' is polite and natural for requests; 'ich will' often sounds too direct or demanding with strangers."
+    },
+    {
+      "id": "ex-c6-fill-01",
+      "type": "fill_blank",
+      "prompt": "Conjugate 'können' in Präsens: Meine Kollegin ___ sehr gut Englisch sprechen.",
+      "acceptedAnswers": ["kann"],
+      "caseSensitive": false,
+      "explanation": "For er/sie/es, 'können' changes its vowel and takes no -t ending: sie kann."
+    },
+    {
+      "id": "ex-c6-fill-02",
+      "type": "fill_blank",
+      "prompt": "Complete the short dialogue with 'dürfen': A: ___ ich hier kurz das Fenster öffnen? B: Ja, gern!",
+      "acceptedAnswers": ["Darf"],
+      "caseSensitive": false,
+      "explanation": "Asking for permission uses 'dürfen'. For 'ich', the Präsens form is 'darf'."
+    },
+    {
+      "id": "ex-c6-fill-03",
+      "type": "fill_blank",
+      "prompt": "Complete with the Präteritum of 'können': Gestern ___ ich leider nicht zum Treffen kommen.",
+      "acceptedAnswers": ["konnte"],
+      "caseSensitive": false,
+      "explanation": "In spoken German, past ability uses Präteritum: 'können' drops its umlaut to become 'konnte'."
+    },
+    {
+      "id": "ex-c6-order-01",
+      "type": "sentence_order",
+      "prompt": "Arrange the elements into a natural workplace sentence.",
+      "tokens": [
+        { "id": "t1", "text": "Morgen" },
+        { "id": "t2", "text": "muss" },
+        { "id": "t3", "text": "ich" },
+        { "id": "t4", "text": "den Bericht" },
+        { "id": "t5", "text": "abgeben." }
+      ],
+      "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+      "explanation": "Time phrase 'Morgen' is in position one, conjugated modal 'muss' in position two, subject 'ich' next, and infinitive 'abgeben' at the end."
+    },
+    {
+      "id": "ex-c6-order-02",
+      "type": "sentence_order",
+      "prompt": "Arrange the elements into a polite request for help.",
+      "tokens": [
+        { "id": "t1", "text": "Könnten" },
+        { "id": "t2", "text": "Sie" },
+        { "id": "t3", "text": "mir" },
+        { "id": "t4", "text": "bitte" },
+        { "id": "t5", "text": "helfen?" }
+      ],
+      "acceptedOrders": [
+        ["t1", "t2", "t3", "t4", "t5"],
+        ["t1", "t2", "t4", "t3", "t5"]
+      ],
+      "explanation": "Yes/no questions start with the finite modal verb 'Könnten', followed by 'Sie', dative 'mir', 'bitte', and infinitive 'helfen' at the end."
+    },
+    {
+      "id": "ex-c6-correct-01",
+      "type": "error_correction",
+      "prompt": "Correct the modal verb conjugation error.",
+      "sourceSentence": "Er musst heute lange im Büro arbeiten.",
+      "acceptedCorrections": [
+        "Er muss heute lange im Büro arbeiten."
+      ],
+      "modelCorrection": "Er muss heute lange im Büro arbeiten.",
+      "explanation": "In Präsens, er/sie/es modal verb forms never take a -t ending: er muss (not musst)."
+    },
+    {
+      "id": "ex-c6-translate-01",
+      "type": "translation",
+      "prompt": "Translate into German: You (informal) are not allowed to park here.",
+      "acceptedAnswers": [
+        "Du darfst hier nicht parken.",
+        "Hier darfst du nicht parken."
+      ],
+      "modelAnswer": "Du darfst hier nicht parken.",
+      "explanation": "Prohibition ('not allowed to / must not') uses 'nicht dürfen' with the infinitive 'parken' at the end."
+    },
+    {
+      "id": "ex-c6-translate-02",
+      "type": "translation",
+      "prompt": "Translate into German: I would like to improve my German for my job.",
+      "acceptedAnswers": [
+        "Ich möchte mein Deutsch für meinen Beruf verbessern.",
+        "Ich möchte mein Deutsch für meinen Job verbessern.",
+        "Ich möchte mein Deutsch für die Arbeit verbessern."
+      ],
+      "modelAnswer": "Ich möchte mein Deutsch für meinen Beruf verbessern.",
+      "explanation": "'möchte' occupies position two and the infinitive 'verbessern' goes to the very end."
+    }
+  ],
+  "completionChecklist": [
+    "I can conjugate können, müssen, wollen, sollen, dürfen and mögen in Präsens.",
+    "I keep the modal verb in position two (or position one in yes/no questions) and send the infinitive to the end.",
+    "I understand the difference between müssen and sollen, and between können and dürfen.",
+    "I know that 'must not' is nicht dürfen (not nicht müssen).",
+    "I can use konnte, musste, wollte and sollte to explain past obligations and plans.",
+    "I completed the 'Was musst du heute machen und was möchtest du machen?' speaking challenge aloud."
+  ]
+}
